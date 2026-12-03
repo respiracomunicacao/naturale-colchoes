@@ -11,7 +11,6 @@ export type Eko7CategorySlug =
   | 'linha-pet'
   | 'linha-textil'
   | 'puff'
-  | 'tapete'
   | 'travesseiro';
 
 export interface Eko7Category {
@@ -59,17 +58,19 @@ export const EKO7_CATEGORIES: Eko7Category[] = [
   { slug: 'linha-pet', label: 'Linha Pet', featuredImage: './images/eko7/dreams-pet-slim.jpg', icon: 'paw' },
   { slug: 'linha-textil', label: 'Linha Têxtil', featuredImage: './images/eko7/edredom-percal-300.jpg', icon: 'shirt' },
   { slug: 'puff', label: 'Puff', featuredImage: './images/eko7/puff-eko7.jpg', icon: 'circle' },
-  { slug: 'tapete', label: 'Tapete', featuredImage: './images/eko7/manta-quantica.jpg', icon: 'grid' },
   { slug: 'travesseiro', label: 'Travesseiro', featuredImage: './images/eko7/travesseiro-viscoelastico.png', icon: 'pillow' },
 ];
 
 const MATTRESS_SIZES = [
-  'Solteiro (0,88 x 1,88m)',
-  'Solteirão (1,19 x 1,88m)',
-  'Casal Padrão (1,38 x 1,88m)',
-  'Queen (1,58 x 1,98m)',
-  'King (1,93 x 2,03m)',
+  'Solteiro',
+  'Solteirão / Viúva',
+  'Casal Padrão',
+  'Queen',
+  'King',
+  'Medidas Especiais sob Consulta',
 ];
+
+const BEDDING_SIZES = ['Solteiro', 'Meio Casal', 'Casal', 'Queen', 'King'];
 
 export const EKO7_PRODUCTS: Eko7Product[] = [
   // ==========================================
@@ -82,8 +83,13 @@ export const EKO7_PRODUCTS: Eko7Product[] = [
     categoryLabel: 'Colchão',
     image: './images/eko7/colchao-vienna.png',
     description:
-      'Estrutura de 20 cm de altura com duas camadas de espuma para suporte e adaptação, revestimento superior em malha, lateral em linho bege e tecnologia quântica.',
-    highlights: ['Altura de 20 cm', 'Duas camadas de espuma', 'Revestimento em malha e linho bege', 'Sistema de tecnologia quântica'],
+      'Estrutura de 20 cm de altura com duas camadas de espuma para suporte e adaptação, revestimento superior em malha, lateral em linho bege e sistema de tecnologia quântica Eko\'7.',
+    highlights: [
+      'Altura de 20 cm com duas camadas de espuma',
+      'Revestimento superior em malha e lateral em linho bege',
+      'Sistema de tecnologia quântica Eko\'7',
+      'Disponível em medidas de Solteiro a King',
+    ],
     sizes: MATTRESS_SIZES,
   },
   {
@@ -93,8 +99,13 @@ export const EKO7_PRODUCTS: Eko7Product[] = [
     categoryLabel: 'Colchão',
     image: './images/eko7/colchao-serie-ouro-premium-pillow.jpg',
     description:
-      'Tecnologias modernas de conforto e ergonomia com pillow top e revestimento em tecido Bouclé texturizado, felpudo e de toque agradável.',
-    highlights: ['Linha Série Ouro com Pillow Top', 'Revestimento nobre em tecido Bouclé', 'Densidade progressiva Eko\'7', 'Tecnologias terapêuticas integradas'],
+      'Tecnologias modernas de conforto e ergonomia da linha Série Ouro com pillow top e revestimento em tecido Bouclé texturizado, felpudo e de toque agradável.',
+    highlights: [
+      'Linha Série Ouro com Pillow Top',
+      'Revestimento em tecido Bouclé texturizado e aconchegante',
+      'Sistema de densidade progressiva Eko\'7',
+      'Tecnologias terapêuticas Eko\'7 sob consulta',
+    ],
     sizes: MATTRESS_SIZES,
   },
   {
@@ -104,29 +115,46 @@ export const EKO7_PRODUCTS: Eko7Product[] = [
     categoryLabel: 'Colchão',
     image: './images/eko7/manta-quantica.jpg',
     description:
-      'Sobrecolchão terapêutico flexível com energia quântica, campo magnético e infravermelho longo, que transforma qualquer cama em uma estação de descanso bioativo.',
-    highlights: ['Portátil e adaptável a qualquer colchão', 'Energia eletromagnética pulsátil e quântica', 'Estimula a microcirculação celular', 'Revestimento antialérgico'],
+      'Tecnologia Premium Eko\'7 revestida em tecido Jacquard luxuoso e resistente, com energia quântica ativada por controle remoto para transformar o descanso diário.',
+    highlights: [
+      'Revestimento em tecido Jacquard luxuoso e resistente',
+      'Tecnologia quântica ativada por controle remoto',
+      'Sobrecolchão prático e adaptável sobre o colchão',
+      'Padrão de qualidade e ergonomia Eko\'7',
+    ],
     sizes: MATTRESS_SIZES,
   },
   {
-    id: 'flexibed-roma',
+    id: 'conjunto-cama-articulada-flexibed-roma',
     name: 'Conjunto Cama Articulada FlexiBed Roma',
     category: 'colchao',
     categoryLabel: 'Colchão',
     image: './images/eko7/flexibed-roma.jpg',
     description:
-      'Cama motorizada articulada com controle sem fio, múltiplos pontos de articulação para cabeça e pernas, proporcionando relaxamento muscular e alívio do refluxo.',
-    highlights: ['Articulação motorizada independente', 'Controle remoto sem fio', 'Posição Gravidade Zero', 'Melhora a circulação e alivia refluxo'],
+      'Cama articulada motorizada da linha FlexiBed que permite ajustar o colchão em diferentes posições para máxima ergonomia, conforto e independência, com cabeceira e base modelo Roma.',
+    highlights: [
+      'Articulação motorizada em diferentes posições',
+      'Base e cabeceira modelo Roma da linha FlexiBed',
+      'Mais ergonomia, conforto e independência no descanso',
+      'Compatível com as tecnologias terapêuticas Eko\'7',
+    ],
+    sizes: MATTRESS_SIZES,
   },
   {
-    id: 'flexibed-gran-jaguar',
+    id: 'conjunto-cama-articulada-flexibed-gran-jaguar',
     name: 'Conjunto Cama Articulada FlexiBed Gran Jaguar',
     category: 'colchao',
     categoryLabel: 'Colchão',
     image: './images/eko7/flexibed-gran-jaguar.jpg',
     description:
-      'Sofisticação máxima em cama articulada com motores de alto torque e baixíssimo ruído, revestimento premium e integração completa de terapias.',
-    highlights: ['Motores ultra silenciosos', 'Pillow top articulável integrado', 'Terapias quânticas e vibromassagem', 'Design imponente e acabamento luxuoso'],
+      'Cama articulada da linha FlexiBed com ajuste individual de posições e design contemporâneo no modelo Gran Jaguar, unindo tecnologia e sofisticação.',
+    highlights: [
+      'Ajuste individual das posições de descanso',
+      'Design contemporâneo no modelo Gran Jaguar',
+      'Estrutura articulada motorizada linha FlexiBed',
+      'Tecnologias terapêuticas Eko\'7 sob consulta',
+    ],
+    sizes: MATTRESS_SIZES,
   },
   {
     id: 'colchao-unico',
@@ -135,8 +163,13 @@ export const EKO7_PRODUCTS: Eko7Product[] = [
     categoryLabel: 'Colchão',
     image: './images/eko7/colchao-unico.jpg',
     description:
-      'Design inovador e conforto personalizado com densidade progressiva inteligente que se molda aos contornos corporais, aliviando pontos de tensão.',
-    highlights: ['Estrutura com perfilado vulcanizado', 'Pastilhas de magnetos e infravermelho', 'Tecido respirável hipoalergênico', 'Excelente sustentação da coluna'],
+      'Design moderno selecionável em cinco opções de revestimento, tampo superior em malha resistente e durável e o conjunto de tecnologias Eko\'7 para o alinhamento da coluna.',
+    highlights: [
+      'Cinco opções de revestimento selecionáveis',
+      'Tampo superior em malha resistente e durável',
+      'Sistema ergonômico de espumas Eko\'7',
+      'Tecnologias Eko\'7 para suporte e bem-estar',
+    ],
     sizes: MATTRESS_SIZES,
   },
   {
@@ -146,8 +179,13 @@ export const EKO7_PRODUCTS: Eko7Product[] = [
     categoryLabel: 'Colchão',
     image: './images/eko7/colchao-serie-ouro-premium.jpg',
     description:
-      'O consagrado clássico da Eko\'7 combinando suporte ortopédico de alta durabilidade, perfilado terapêutico e campo bioenergético ativo.',
-    highlights: ['Linha Série Ouro consagrada', 'Alinhamento postural perfeito', 'Pastilhas de photon e neodímio', 'Tecido nobre de toque aveludado'],
+      'Versão sem pillow top da consagrada linha Série Ouro, com foco em ergonomia avançada, suporte ortopédico e revestimento em tecido Bouclé texturizado e aconchegante.',
+    highlights: [
+      'Versão sem pillow top da Linha Série Ouro',
+      'Revestimento em tecido Bouclé texturizado e aconchegante',
+      'Ergonomia avançada com suporte ortopédico',
+      'Tecnologias terapêuticas Eko\'7 integradas',
+    ],
     sizes: MATTRESS_SIZES,
   },
   {
@@ -157,8 +195,13 @@ export const EKO7_PRODUCTS: Eko7Product[] = [
     categoryLabel: 'Colchão',
     image: './images/eko7/colchao-pangeia.jpg',
     description:
-      'Inspirado na união dos elementos da natureza, oferece equilíbrio entre firmeza ortopédica e acolhimento com tecidos ecológicos respiráveis.',
-    highlights: ['Equilíbrio entre firmeza e maciez', 'Ventilação contínua interna', 'Terapias magnética e infravermelha', 'Tratamento antimicrobiano de fábrica'],
+      'Colchão ergonômico sustentável produzido com matérias-primas naturais e recicláveis: revestimento externo em linho, etiquetas em algodão e tampo produzido com fio PET reciclado.',
+    highlights: [
+      'Conceito sustentável com matérias-primas naturais e recicláveis',
+      'Revestimento externo em linho e etiquetas em algodão',
+      'Tampo produzido com fio de garrafa PET reciclado',
+      'Respirável com auxílio à regulação térmica e ergonomia correta',
+    ],
     sizes: MATTRESS_SIZES,
   },
   {
@@ -168,8 +211,13 @@ export const EKO7_PRODUCTS: Eko7Product[] = [
     categoryLabel: 'Colchão',
     image: './images/eko7/colchao-news.jpg',
     description:
-      'Conceito jovem e dinâmico com tecnologia de ponta para quem busca revigorar as energias corporais durante as noites de sono.',
-    highlights: ['Design contemporâneo', 'Espuma de alta resiliência', 'Camadas anatômicas de relaxamento', 'Garantia de fábrica estendida'],
+      'Revestimento em malha de toque suave, macio e alta resistência combinado às tecnologias exclusivas Eko\'7 para noites confortáveis e reparadoras.',
+    highlights: [
+      'Revestimento em malha de toque suave e macio',
+      'Alta resistência e durabilidade no uso diário',
+      'Estrutura ergonômica com espumas de produção própria',
+      'Tecnologias exclusivas Eko\'7 integradas',
+    ],
     sizes: MATTRESS_SIZES,
   },
   {
@@ -179,8 +227,13 @@ export const EKO7_PRODUCTS: Eko7Product[] = [
     categoryLabel: 'Colchão',
     image: './images/eko7/colchao-seven.jpg',
     description:
-      'Sete zonas diferenciadas de sustentação para apoiar precisamente cabeça, ombros, lombar, quadril, coxas, pernas e pés.',
-    highlights: ['7 Zonas ergonômicas de conforto', 'Alívio preciso da pressão lombar', 'Espumas ecológicas certificadas', 'Campo magnético terapêutico'],
+      'Combina tecnologia, conforto e qualidade em cada detalhe para acolher o corpo com equilíbrio entre suporte ortopédico e bem-estar contínuo.',
+    highlights: [
+      'Equilíbrio entre suporte ergonômico e conforto acolhedor',
+      'Camadas de alta performance Eko\'7',
+      'Tecnologias terapêuticas integradas (magnetos e infravermelho longo)',
+      'Acabamento premium pensado para o bem-estar contínuo',
+    ],
     sizes: MATTRESS_SIZES,
   },
   {
@@ -190,8 +243,13 @@ export const EKO7_PRODUCTS: Eko7Product[] = [
     categoryLabel: 'Colchão',
     image: './images/eko7/colchao-lunar.jpg',
     description:
-      'Desenvolvido para proporcionar noites serenas e reparadoras, integrando perfilado especial com massagem tipo do-in e frescor constante.',
-    highlights: ['Perfilado massageador do-in', 'Conforto térmico aprimorado', 'Estrutura ortopédica indeformável', 'Acabamento em malha suave'],
+      'Estrutura de espumas em sistema de densidade progressiva que se molda aos pontos de pressão do corpo, entregando equilíbrio entre conforto, resiliência e alinhamento postural.',
+    highlights: [
+      'Sistema de espumas com densidade progressiva',
+      'Adaptação ergonômica aos pontos de pressão corporal',
+      'Equilíbrio ideal entre conforto e resiliência',
+      'Tecnologias de descanso Eko\'7',
+    ],
     sizes: MATTRESS_SIZES,
   },
   {
@@ -201,9 +259,14 @@ export const EKO7_PRODUCTS: Eko7Product[] = [
     categoryLabel: 'Colchão',
     image: './images/eko7/colchao-baby.jpg',
     description:
-      'Projetado com densidade milimetricamente calibrada para a coluna em desenvolvimento dos bebês e crianças, com revestimento impermeável e seguro.',
-    highlights: ['Calibrado para coluna infantil', 'Revestimento impermeável e lavável', '100% Livre de químicos agressivos', 'Proteção antialérgica total'],
-    sizes: ['Berço Americano (0,70 x 1,30m)', 'Mini Cama (0,70 x 1,50m)'],
+      'Colchão infantil e para berço com revestimento superior em malha macia e respirável para regulação térmica, perfilado terapêutico NanoEX® antialérgico e disponibilidade na versão antirrefluxo.',
+    highlights: [
+      'Desenvolvido especialmente para bebês e crianças',
+      'Revestimento superior em malha macia e respirável',
+      'Perfilado terapêutico NanoEX® impermeável e antialérgico',
+      'Disponível na versão com sistema antirrefluxo',
+    ],
+    sizes: ['Berço Padrão / Americano (consulte medidas)', 'Versão Antirrefluxo sob Consulta'],
   },
   {
     id: 'colchao-diamante',
@@ -212,8 +275,13 @@ export const EKO7_PRODUCTS: Eko7Product[] = [
     categoryLabel: 'Colchão',
     image: './images/eko7/colchao-diamante.jpg',
     description:
-      'Modelo topo de linha da Eko\'7 que combina alta performance ortopédica, conforto extremo e as mais avançadas tecnologias do sono.',
-    highlights: ['Modelo topo de linha Eko\'7', 'Alta performance ortopédica', 'Densidade progressiva e perfilado', 'Magnetoterapia, infravermelho e massagem'],
+      'Modelo topo de linha da Eko\'7 ("o melhor colchão da sua vida"), combinando alta performance ortopédica, conforto extremo, sofisticação estética e as tecnologias mais avançadas do sono.',
+    highlights: [
+      'Modelo topo de linha e altíssimo padrão Eko\'7',
+      'Alta performance ortopédica e suporte para a coluna',
+      'Conforto extremo com texturas suaves e acabamento nobre',
+      'Compatível com todas as tecnologias terapêuticas Eko\'7',
+    ],
     sizes: MATTRESS_SIZES,
   },
   {
@@ -223,19 +291,30 @@ export const EKO7_PRODUCTS: Eko7Product[] = [
     categoryLabel: 'Colchão',
     image: './images/eko7/colchao-renova.png',
     description:
-      'Focado na renovação celular e alívio do estresse diário através da indução de ondas bioenergéticas relaxantes durante as fases do sono.',
-    highlights: ['Tecnologia de indução de relaxamento', 'Perfilado terapêutico respirável', 'Densidade progressiva inteligente', 'Tecido em malha nobre'],
+      'Reúne conforto, suporte ortopédico e tecnologias exclusivas Eko\'7 em uma versão mais acessível, ideal para proporcionar noites restauradoras com excelente custo-benefício.',
+    highlights: [
+      'Versão mais acessível com padrão de qualidade Eko\'7',
+      'Reúne conforto, suporte postural e tecnologias exclusivas',
+      'Espumas de fabricação própria de alta durabilidade',
+      'Excelente custo-benefício para noites restauradoras',
+    ],
     sizes: MATTRESS_SIZES,
   },
   {
-    id: 'flexibed-lisboa',
+    id: 'conjunto-cama-articulada-flexibed-lisboa',
     name: 'Conjunto Cama Articulada FlexiBed Lisboa',
     category: 'colchao',
     categoryLabel: 'Colchão',
     image: './images/eko7/flexibed-lisboa.jpg',
     description:
-      'Cama articulada de design europeu com estrutura robusta, silenciosa e controle sem fio para posicionamento ideal do corpo ao dormir ou ler.',
-    highlights: ['Design europeu contemporâneo', 'Articulações independentes sem ruídos', 'Controle intuitivo sem fio', 'Melhora circulação das pernas'],
+      'Cama articulada da linha FlexiBed com ajuste individual dos colchões em diferentes posições e design elegante da base Lisboa.',
+    highlights: [
+      'Ajuste individual dos colchões em múltiplas posições',
+      'Design da base Lisboa integrada à linha FlexiBed',
+      'Conforto ergonômico para dormir, ler ou relaxar',
+      'Tecnologias terapêuticas Eko\'7 sob consulta',
+    ],
+    sizes: MATTRESS_SIZES,
   },
 
   // ==========================================
@@ -248,20 +327,30 @@ export const EKO7_PRODUCTS: Eko7Product[] = [
     categoryLabel: 'Box e Cama',
     image: './images/eko7/cama-grecia.jpg',
     description:
-      'Design clássico e imponente com estrutura robusta em madeira de reflorestamento imunizada e estofamento refinado.',
-    highlights: ['Estrutura em madeira tratada', 'Pés de madeira nobre maciça', 'Estofamento artesanal', 'Design atemporal'],
+      'Inspirada nas curvas da arquitetura grega, a Cama Grécia combina formas suaves, acabamento refinado e design acolhedor para compor o dormitório.',
+    highlights: [
+      'Inspirada nas curvas da arquitetura grega',
+      'Formas suaves e design acolhedor',
+      'Estrutura projetada para os colchões Eko\'7',
+      'Opções de cores e revestimentos sob consulta',
+    ],
     sizes: MATTRESS_SIZES,
   },
   {
     id: 'conjuntos-bicama',
-    name: 'Conjuntos Bicama Eko\'7',
+    name: 'Conjuntos Bicama',
     category: 'box-e-cama',
     categoryLabel: 'Box e Cama',
     image: './images/eko7/conjuntos-bicama.jpg',
     description:
-      'Praticidade e versatilidade com cama auxiliar embutida de fácil deslizamento, perfeita para otimizar espaço em quartos de hóspedes.',
-    highlights: ['Cama auxiliar de fácil abertura', 'Rodízios de alta resistência', 'Aproveitamento inteligente de espaço', 'Madeira tratada e acabamento estofado'],
-    sizes: ['Solteiro (0,88 x 1,88m)'],
+      'Box bicama prático e funcional com colchões de características impermeáveis, disponível em versões com baú ou cama auxiliar elevada para otimizar espaço.',
+    highlights: [
+      'Box bicama prático para otimização de espaço',
+      'Colchões com características impermeáveis',
+      'Disponível em versões com baú ou cama auxiliar elevada',
+      'Acabamento estofado coordenado com a linha Eko\'7',
+    ],
+    sizes: ['Solteiro (consulte versões com baú ou auxiliar elevada)'],
   },
   {
     id: 'cama-roma',
@@ -270,8 +359,13 @@ export const EKO7_PRODUCTS: Eko7Product[] = [
     categoryLabel: 'Box e Cama',
     image: './images/eko7/cama-roma.jpg',
     description:
-      'Elegância minimalista com bordas ligeiramente recuadas, conferindo leveza visual ao ambiente sem abrir mão da robustez.',
-    highlights: ['Perfil elegante e minimalista', 'Bordas chanfradas e estofadas', 'Fácil de limpar', 'Excelente sustentação'],
+      'Estilo clássico e elegante revestido em linho sustentável, resistente e com possibilidade de escolha de cor para harmonizar com o ambiente.',
+    highlights: [
+      'Estilo clássico e elegante',
+      'Revestimento em linho sustentável e resistente',
+      'Escolha de cor personalizada sob consulta',
+      'Sustentação estável para colchões Eko\'7',
+    ],
     sizes: MATTRESS_SIZES,
   },
   {
@@ -281,8 +375,13 @@ export const EKO7_PRODUCTS: Eko7Product[] = [
     categoryLabel: 'Box e Cama',
     image: './images/eko7/cama-lisboa.jpg',
     description:
-      'Linhas refinadas com acabamento em tecidos nobres e estrutura sólida projetada para sustentar os colchões terapêuticos com estabilidade total.',
-    highlights: ['Acabamento estofado refinado', 'Estrutura reforçada de longa durabilidade', 'Sem ruídos ou rangidos', 'Disponível em várias cores'],
+      'Estrutura moderna em MDF projetada para aumentar a durabilidade do colchão, com visual contemporâneo e opções de cores de revestimento.',
+    highlights: [
+      'Estrutura moderna em MDF de alta resistência',
+      'Projetada para aumentar a durabilidade do colchão',
+      'Opções de cores de revestimento sob consulta',
+      'Acabamento limpo e sofisticado',
+    ],
     sizes: MATTRESS_SIZES,
   },
   {
@@ -292,8 +391,13 @@ export const EKO7_PRODUCTS: Eko7Product[] = [
     categoryLabel: 'Box e Cama',
     image: './images/eko7/cama-gran-jaguar.jpg',
     description:
-      'Presença marcante e acabamento de alto padrão de marcenaria com estofamento primoroso para suítes de luxo.',
-    highlights: ['Padrão de luxo para suítes', 'Estofamento volumoso e confortável', 'Pés de sustentação reforçados', 'Encaixe sob medida'],
+      'Linhas arrojadas e contemporâneas que protegem e valorizam o colchão, com variação de cores de revestimento para compor suítes sofisticadas.',
+    highlights: [
+      'Linhas arrojadas e design contemporâneo',
+      'Estrutura pensada para proteger o colchão',
+      'Variação de cores de revestimento sob consulta',
+      'Presença marcante para o dormitório',
+    ],
     sizes: MATTRESS_SIZES,
   },
   {
@@ -303,8 +407,13 @@ export const EKO7_PRODUCTS: Eko7Product[] = [
     categoryLabel: 'Box e Cama',
     image: './images/eko7/box-slim.jpg',
     description:
-      'Base de perfil rebaixado e moderno que deixa o colchão em evidência, mantendo a firmeza necessária para o alinhamento da coluna.',
-    highlights: ['Perfil rebaixado slim', 'Design moderno e discreto', 'Estrutura firme e ventilada', 'Cantoneiras de acabamento'],
+      'Caixaria de espessura mais baixa que transmite leveza visual ao dormitório, combinada a pés de madeira e firmeza adequada para o colchão.',
+    highlights: [
+      'Caixaria de perfil baixo que transmite leveza visual',
+      'Pés de madeira com acabamento elegante',
+      'Base firme e estável para colchões Eko\'7',
+      'Opções de cores sob consulta',
+    ],
     sizes: MATTRESS_SIZES,
   },
   {
@@ -314,30 +423,45 @@ export const EKO7_PRODUCTS: Eko7Product[] = [
     categoryLabel: 'Box e Cama',
     image: './images/eko7/box-classico.jpg',
     description:
-      'Base sólida e silenciosa com cantoneiras de proteção e acabamento em tecidos coordenados com a linha de colchões.',
-    highlights: ['Base firme que protege o colchão', 'Pés rosqueáveis com sapatas niveladoras', 'Cantoneiras de proteção plástica', 'Diversas opções de cores de tecido'],
+      'Design moderno, fácil mobilidade e alta resistência, fabricado com espuma de produção própria Eko\'7 e revestimentos que coordenam com os colchões da marca.',
+    highlights: [
+      'Design moderno com fácil mobilidade',
+      'Espuma de produção própria Eko\'7',
+      'Alta resistência estrutural',
+      'Opções de cores e tecidos coordenados',
+    ],
     sizes: MATTRESS_SIZES,
   },
   {
-    id: 'box-bau-moderno',
-    name: 'Box Baú Moderno',
+    id: 'box-bau-1',
+    name: 'Box Baú (Modelo Moderno)',
     category: 'box-e-cama',
     categoryLabel: 'Box e Cama',
     image: './images/eko7/box-bau-moderno.jpg',
     description:
-      'Abertura assistida por pistões a gás com amplo espaço interno para armazenamento de roupas de cama, travesseiros e malas.',
-    highlights: ['Pistões a gás de abertura suave', 'Amplo compartimento interno livre', 'Estrutura bipartida nos tamanhos casal', 'Revestimento resistente'],
+      'Solução inteligente de otimização de espaço com armazenamento discreto sob o colchão e design moderno, ideal para guardar roupas de cama e enxoval.',
+    highlights: [
+      'Otimização de espaço com armazenamento discreto sob o colchão',
+      'Design moderno coordenado aos colchões Eko\'7',
+      'Praticidade na organização diária do dormitório',
+      'Consulte opções de tamanhos e revestimentos',
+    ],
     sizes: MATTRESS_SIZES,
   },
   {
-    id: 'box-bau-madeira',
-    name: 'Box Baú Madeira',
+    id: 'box-bau',
+    name: 'Box Baú (Multilâminas e Madeira Maciça)',
     category: 'box-e-cama',
     categoryLabel: 'Box e Cama',
     image: './images/eko7/box-bau-madeira.jpg',
     description:
-      'Construção reforçada em madeira selecionada com fundo reforçado para suportar cargas pesadas de armazenamento sem ceder.',
-    highlights: ['Madeira tratada com garantia', 'Fundo de alta resistência', 'Articulação mecânica duradoura', 'Praticidade de organização'],
+      'Totalmente revestido com o tecido superior, fabricado em multilâminas e madeira tratada com estrutura em madeira maciça para máxima durabilidade e espaço interno.',
+    highlights: [
+      'Totalmente revestido com o tecido superior',
+      'Fabricado em multilâminas e madeira tratada',
+      'Estrutura reforçada em madeira maciça',
+      'Amplo espaço interno para organização',
+    ],
     sizes: MATTRESS_SIZES,
   },
   {
@@ -347,23 +471,33 @@ export const EKO7_PRODUCTS: Eko7Product[] = [
     categoryLabel: 'Box e Cama',
     image: './images/eko7/bau-de-peseira.jpg',
     description:
-      'Móvel complementar posicionado aos pés da cama que serve como assento e como baú espaçoso para guardar mantas e cobertores.',
-    highlights: ['Assento estofado confortável', 'Espaço interno generoso', 'Design harmonizado com a cabeceira e box', 'Pés em madeira maciça'],
+      'Baú funcional posicionado aos pés da cama para auxiliar na organização do quarto, com escolha de cor de revestimento harmonizada ao conjunto.',
+    highlights: [
+      'Baú funcional para os pés da cama',
+      'Escolha de cor de revestimento sob consulta',
+      'Organização prática de mantas e enxoval',
+      'Design harmonizado com a linha Box e Cabeceiras Eko\'7',
+    ],
   },
 
   // ==========================================
   // 3. CABECEIRA (4 PRODUTOS OFICIAIS EKO'7)
   // ==========================================
   {
-    id: 'cabeceira-olimpia',
+    id: 'cabeceira-modular-olimpia',
     name: 'Cabeceira Modular Olímpia',
     category: 'cabeceira',
     categoryLabel: 'Cabeceira',
     image: './images/eko7/cabeceira-olimpia.jpg',
     description:
-      'Módulos verticais imponentes com preenchimento em espuma Eko\'7 de alto toque e fixação segura na parede ou no box.',
-    highlights: ['Placas estofadas verticais', 'Espuma confortável para apoio de leitura', 'Fixação versátil parede ou frame box', 'Tecidos selecionados de alta gramatura'],
-    sizes: ['Casal (1,40m)', 'Queen (1,60m)', 'King (1,95m)', 'Sob Medida'],
+      'Cabeceira modular personalizável que permite escolher tecido e cor, fabricada com espuma própria Eko\'7 para aliar aconchego estético e conforto ao encostar.',
+    highlights: [
+      'Sistema modular personalizável',
+      'Permite escolher tecido e cor sob consulta',
+      'Fabricada com espuma própria Eko\'7',
+      'Visual imponente e acolhedor para o quarto',
+    ],
+    sizes: ['Casal', 'Queen', 'King', 'Sob Medida'],
   },
   {
     id: 'cabeceira-roma',
@@ -372,9 +506,14 @@ export const EKO7_PRODUCTS: Eko7Product[] = [
     categoryLabel: 'Cabeceira',
     image: './images/eko7/cabeceira-roma.jpg',
     description:
-      'Linhas retas e desenho minimalista que se harmoniza perfeitamente com projetos de arquitetura de interiores modernos.',
-    highlights: ['Perfil slim contemporâneo', 'Fácil manutenção e limpeza', 'Excelente para quartos compactos ou amplos', 'Diversidade de texturas'],
-    sizes: ['Solteiro (0,90m)', 'Casal (1,40m)', 'Queen (1,60m)', 'King (1,95m)'],
+      'Estilo clássico e elegante revestido em linho sustentável, resistente e personalizável na cor para compor o conjunto com a Cama Roma ou Box Eko\'7.',
+    highlights: [
+      'Estilo clássico e atemporal',
+      'Revestimento em linho sustentável e resistente',
+      'Personalizável na cor sob consulta',
+      'Acabamento coordenado com a linha de camas Eko\'7',
+    ],
+    sizes: ['Solteiro', 'Casal', 'Queen', 'King'],
   },
   {
     id: 'cabeceira-cincinnati',
@@ -383,9 +522,14 @@ export const EKO7_PRODUCTS: Eko7Product[] = [
     categoryLabel: 'Cabeceira',
     image: './images/eko7/cabeceira-cincinnati.jpg',
     description:
-      'Desenho geométrico elegante com costuras pespontadas que transmitem aconchego e modernidade para o dormitório.',
-    highlights: ['Pesponto geométrico refinado', 'Espuma resiliente de alto suporte', 'Estrutura em madeira naval', 'Fácil instalação'],
-    sizes: ['Casal (1,40m)', 'Queen (1,60m)', 'King (1,95m)'],
+      'Linhas modernas e delicadas que valorizam a decoração do dormitório, produzida com espuma própria Eko\'7 e revestimento personalizável.',
+    highlights: [
+      'Linhas modernas e delicadas',
+      'Produzida com espuma própria Eko\'7',
+      'Opções de revestimento e cores personalizáveis',
+      'Conforto estofado para apoio de leitura',
+    ],
+    sizes: ['Casal', 'Queen', 'King'],
   },
   {
     id: 'cabeceira-rio',
@@ -394,53 +538,78 @@ export const EKO7_PRODUCTS: Eko7Product[] = [
     categoryLabel: 'Cabeceira',
     image: './images/eko7/cabeceira-rio.jpg',
     description:
-      'Inspiração orgânica e fluida com curvas suaves e acolchoamento generoso para apoiar as costas com total conforto.',
-    highlights: ['Design orgânico acolhedor', 'Acolchoamento espesso', 'Tecido aveludado ou linho', 'Acabamento artesanal'],
-    sizes: ['Casal (1,40m)', 'Queen (1,60m)', 'King (1,95m)'],
+      'Visual clean e versátil que se adapta facilmente a diferentes estilos de quarto, fabricada com espuma própria Eko\'7 e opções variadas de revestimento.',
+    highlights: [
+      'Visual clean e versátil',
+      'Espuma própria Eko\'7 para apoio confortável',
+      'Opções de tecidos e cores sob consulta',
+      'Acabamento elegante e contemporâneo',
+    ],
+    sizes: ['Casal', 'Queen', 'King'],
   },
 
   // ==========================================
   // 4. CADEIRA E POLTRONA (4 PRODUTOS OFICIAIS EKO'7)
   // ==========================================
   {
-    id: 'poltrona-eko7',
-    name: 'Poltrona Eko\'7 Reclinável',
+    id: 'poltrona',
+    name: 'Poltrona',
     category: 'cadeira-e-poltrona',
     categoryLabel: 'Cadeira e Poltrona',
     image: './images/eko7/poltrona-eko7.jpg',
     description:
-      'Poltrona reclinável ergonômica equipada com magnetos, infravermelho longo e sistema de vibromassagem multizona para relaxamento total.',
-    highlights: ['Reclinação em múltiplos estágios', 'Massagem vibratória programável', 'Magnetoterapia e photonterapia na coluna', 'Apoio de pernas retrátil e macio'],
+      'Poltrona de descanso desenvolvida com camadas multilâminas de espuma própria Eko\'7 de densidade equilibrada. Disponível sob consulta com diferenciais como porta-copos, entrada USB, reclinação e sistema de elevação auxiliar.',
+    highlights: [
+      'Camadas multilâminas de espuma própria Eko\'7',
+      'Densidade equilibrada projetada para o relaxamento',
+      'Opções com porta-copos, entrada USB, reclinação e elevação auxiliar sob consulta',
+      'Opções de cores e revestimentos sob encomenda',
+    ],
   },
   {
     id: 'cadeira-diretor',
-    name: 'Cadeira Diretor Eko\'7',
+    name: 'Cadeira Diretor',
     category: 'cadeira-e-poltrona',
     categoryLabel: 'Cadeira e Poltrona',
     image: './images/eko7/cadeira-diretor.png',
     description:
-      'Cadeira executiva com estofamento de densidade inteligente Eko\'7 e apoio postural que alivia a pressão na coluna lombar durante o expediente.',
-    highlights: ['Mecanismo de regulagem de altura e inclinação', 'Espuma anatômica que não deforma', 'Base giratória em aço cromado', 'Tecido respirável e durável'],
+      'Acabamento refinado em couríssimo com base giratória e apoios de braço cromados, oferecendo regulagem de altura, inclinação de tronco e ajuste de braços com espuma própria Eko\'7.',
+    highlights: [
+      'Acabamento em couríssimo de fácil conservação',
+      'Base giratória e apoios de braço cromados',
+      'Regulagem de altura, inclinação de tronco e ajuste de braços',
+      'Espuma própria Eko\'7 para postura ativa no trabalho',
+    ],
   },
   {
     id: 'cadeira-presidente',
-    name: 'Cadeira Presidente Eko\'7',
+    name: 'Cadeira Presidente',
     category: 'cadeira-e-poltrona',
     categoryLabel: 'Cadeira e Poltrona',
     image: './images/eko7/cadeira-presidente.png',
     description:
-      'O ápice em ergonomia executiva com encosto alto, apoio de cabeça integrado, pastilhas bioenergéticas e mecanismo relax sincronizado.',
-    highlights: ['Encosto alto com apoio cervical', 'Tecnologias magnética e photon integradas', 'Braços acolchoados com regulagem', 'Máximo conforto para longas jornadas'],
+      'Versão premium impermeável em couríssimo com sistema de massagem integrado, base giratória e apoios de braço cromados, além de regulagem de altura, inclinação de tronco e braços.',
+    highlights: [
+      'Versão premium impermeável em couríssimo com massagem',
+      'Base giratória e apoios de braço cromados',
+      'Regulagem de altura, inclinação de tronco e ajuste de braços',
+      'Ergonomia avançada com tecnologias terapêuticas Eko\'7',
+    ],
   },
   {
     id: 'cadeira-secretaria',
-    name: 'Cadeira Secretária Ergonômica',
+    name: 'Cadeira Secretaria',
     category: 'cadeira-e-poltrona',
     categoryLabel: 'Cadeira e Poltrona',
     image: './images/eko7/cadeira-secretaria.jpg',
     description:
-      'Compacta e ergonômica com regulagem pneumática de altura, proporcionando suporte anatômico ideal para estações de trabalho dinâmicas.',
-    highlights: ['Compacta e ágil', 'Ajuste de altura milimétrico', 'Rodízios macios anti-risco', 'Espuma injetada de alta densidade'],
+      'Cadeira ergonômica funcional com espuma própria Eko\'7, base giratória, regulagem de altura, inclinação de tronco e ajuste de braços para o dia a dia de trabalho ou estudo.',
+    highlights: [
+      'Espuma de produção própria Eko\'7',
+      'Base giratória funcional e compacta',
+      'Regulagem de altura e inclinação de tronco',
+      'Ajuste de braços para maior ergonomia diária',
+    ],
   },
 
   // ==========================================
@@ -453,8 +622,13 @@ export const EKO7_PRODUCTS: Eko7Product[] = [
     categoryLabel: 'Calçados',
     image: './images/eko7/chinelo-nuvem.jpg',
     description:
-      'Sensação de caminhar sobre nuvens com alívio imediato da pressão nos calcanhares e articulações, formato anatômico e pastilhas de magnetos e infravermelho longo.',
-    highlights: ['Amortecimento ultra macio', 'Design anatômico ergonômico', 'Pastilhas de magnetos e infravermelho', 'Alívio para esporão de calcâneo e fascite'],
+      'Chinelo ultramacio com design anatômico ergonômico desenvolvido para oferecer leveza, conforto ao caminhar e bem-estar para os pés no uso diário.',
+    highlights: [
+      'Sensação macia e leve a cada passo',
+      'Design anatômico ergonômico',
+      'Conforto prolongado para o dia a dia',
+      'Consulte numerações e cores disponíveis',
+    ],
   },
   {
     id: 'tenis-fn1',
@@ -463,8 +637,13 @@ export const EKO7_PRODUCTS: Eko7Product[] = [
     categoryLabel: 'Calçados',
     image: './images/eko7/tenis-fn1.jpg',
     description:
-      'Tênis esportivo e casual com palmilha terapêutica ortopédica Eko\'7, cabedal respirável em tecido knit e solado com absorção de impacto superior.',
-    highlights: ['Palmilha terapêutica interna', 'Cabedal em tecido knit flexível e respirável', 'Solado antiderrapante com alta absorção', 'Ideal para caminhadas e dia a dia'],
+      'Tênis esportivo e casual da linha Eko\'7 projetado para unir conforto anatômico, leveza e tecnologias de bem-estar para caminhadas e rotina diária.',
+    highlights: [
+      'Design moderno para uso esportivo e casual',
+      'Conforto anatômico para caminhadas e dia a dia',
+      'Tecnologias de bem-estar Eko\'7',
+      'Consulte grade de numerações disponível',
+    ],
   },
   {
     id: 'chinelo-masculino',
@@ -473,8 +652,13 @@ export const EKO7_PRODUCTS: Eko7Product[] = [
     categoryLabel: 'Calçados',
     image: './images/eko7/chinelo-masculino.jpg',
     description:
-      'Sandália de dedo masculina com solado anatômico resistente, tiras largas confortáveis e pinos massageadores com pastilhas bioenergéticas.',
-    highlights: ['Pinos massageadores de reflexologia', 'Resistente à água e de fácil lavagem', 'Ímãs e infravermelho distribuídos nos pontos reflexos', 'Conforto e descanso para os pés'],
+      'Chinelo masculino ergonômico com solado anatômico e tecnologias de bem-estar Eko\'7 (magnetos e infravermelho longo), proporcionando conforto e descanso para os pés.',
+    highlights: [
+      'Solado anatômico resistente para uso diário',
+      'Tecnologias de bem-estar Eko\'7 integradas',
+      'Conforto e descanso para os pés',
+      'Consulte numerações disponíveis',
+    ],
   },
   {
     id: 'chinelo-feminino',
@@ -483,8 +667,13 @@ export const EKO7_PRODUCTS: Eko7Product[] = [
     categoryLabel: 'Calçados',
     image: './images/eko7/chinelo-feminino.jpg',
     description:
-      'Chinelo feminino ortopédico com cores elegantes, relevo especial para ativação da circulação plantar e tecnologias terapêuticas integradas.',
-    highlights: ['Design feminino delicado e ergonômico', 'Estimula a microcirculação sanguínea nos pés', 'Camada de amortecimento suave', 'Auxilia no alívio de pernas pesadas e cansaço'],
+      'Chinelo feminino anatômico que alia leveza, estilo delicado e tecnologias terapêuticas Eko\'7 (magnetos e infravermelho longo) para o bem-estar diário dos pés.',
+    highlights: [
+      'Design feminino anatômico e confortável',
+      'Tecnologias de bem-estar Eko\'7 integradas',
+      'Leveza e praticidade para o cotidiano',
+      'Consulte numerações e cores disponíveis',
+    ],
   },
 
   // ==========================================
@@ -497,8 +686,13 @@ export const EKO7_PRODUCTS: Eko7Product[] = [
     categoryLabel: 'Colchonete',
     image: './images/eko7/colchonete-nomade.jpg',
     description:
-      'Colchonete enrolável e portátil para viagens, camping ou descanso em qualquer lugar. Núcleo em espuma D28 com perfilado e tecnologias bioativas.',
-    highlights: ['Fácil de enrolar e transportar com alça', 'Espuma D28 e perfilado vulcanizado', 'Magnetos e infravermelho longo', 'Tecido resistente e lavável'],
+      'Colchonete portátil ideal para viagens, lazer e aventuras, confeccionado em espuma D28 com perfilado e tecnologias de magnetos e infravermelho longo Eko\'7.',
+    highlights: [
+      'Portátil e prático para viagens e momentos de aventura',
+      'Espuma D28 com perfilado terapêutico',
+      'Equipado com magnetos e infravermelho longo',
+      'Fácil de enrolar, transportar e higienizar',
+    ],
   },
   {
     id: 'colchonete-equilibrium',
@@ -507,12 +701,17 @@ export const EKO7_PRODUCTS: Eko7Product[] = [
     categoryLabel: 'Colchonete',
     image: './images/eko7/colchonete-equilibrium.jpg',
     description:
-      'Ideal para sessões de alongamento, yoga, pilates e meditação, proporcionando a firmeza necessária para postura estável e conforto das articulações.',
-    highlights: ['Espuma aglomerada de alta densidade', 'Espessura de 3 cm com firmeza calibrada', 'Revestimento higiênico de fácil limpeza', 'Suporte firme para práticas corporais'],
+      'Desenvolvido para práticas de alongamento, yoga e meditação, com espuma aglomerada firme de 3 cm que entrega estabilidade e conforto articular.',
+    highlights: [
+      'Ideal para alongamento, yoga e meditação',
+      'Espuma aglomerada firme com 3 cm de espessura',
+      'Estabilidade postural e apoio confortável',
+      'Fácil higienização após as práticas',
+    ],
   },
 
   // ==========================================
-  // 7. LINHA FITNESS (12 PRODUTOS OFICIAIS EKO'7)
+  // 7. LINHA FITNESS (17 PRODUTOS OFICIAIS EKO'7 — FIO EMANA®)
   // ==========================================
   {
     id: 'top-fitness-nadador',
@@ -521,18 +720,46 @@ export const EKO7_PRODUCTS: Eko7Product[] = [
     categoryLabel: 'Linha Fitness',
     image: './images/eko7/top-fitness-nadador.jpg',
     description:
-      'Top esportivo com recorte nadador nas costas para liberdade de movimentos, sustentação anatômica e tecido com fio inteligente de infravermelho longo.',
-    highlights: ['Recorte nadador anatômico', 'Alta sustentação com compressão suave', 'Tecnologia com minerais bioativos', 'Respirabilidade e secagem rápida'],
+      'Top esportivo com recorte nadador desenvolvido com o fio inteligente Emana®, cujos minerais bioativos emitem infravermelho longo para mais conforto térmico, bem-estar e performance nos treinos.',
+    highlights: [
+      'Confeccionado com Fio Emana® (infravermelho longo)',
+      'Recorte nadador para liberdade de movimentos',
+      'Estimula a microcirculação e auxilia na recuperação muscular',
+      'Propriedades permanentes mesmo após lavagens',
+    ],
+    sizes: ['Consulte grade de tamanhos (P ao GG)'],
+  },
+  {
+    id: 'bermuda-feminina',
+    name: 'Bermuda Feminina',
+    category: 'linha-fitness',
+    categoryLabel: 'Linha Fitness',
+    image: './images/eko7/bermuda-feminina.jpg',
+    description:
+      'Bermuda feminina com comprimento alongado, tecido leve, respirável e alta sustentação com Fio Emana®, ideal para atividades físicas auxiliando na firmeza, redução da fadiga e recuperação muscular.',
+    highlights: [
+      'Comprimento alongado com alta sustentação e conforto',
+      'Tecido leve e respirável com Fio Emana®',
+      'Auxilia na redução da fadiga e recuperação muscular',
+      'Propriedades bioativas permanentes após lavagens',
+    ],
+    sizes: ['Consulte grade de tamanhos (P ao GG)'],
   },
   {
     id: 'bermuda-masculina',
-    name: 'Bermuda Masculina Fitness',
+    name: 'Bermuda Masculina',
     category: 'linha-fitness',
     categoryLabel: 'Linha Fitness',
     image: './images/eko7/bermuda-masculina.jpg',
     description:
-      'Bermuda para treino e corrida masculina com tecido elástico de alta performance, auxiliando na redução da fadiga muscular e melhorando a microcirculação.',
-    highlights: ['Compressão gradual que reduz a vibração muscular', 'Cós anatômico reforçado', 'Bolsos estratégicos funcionais', 'Tecido térmico respirável'],
+      'Bermuda masculina esportiva desenvolvida com o fio inteligente Emana® (infravermelho longo), proporcionando conforto, respirabilidade e apoio à recuperação muscular durante e após os treinos.',
+    highlights: [
+      'Tecnologia Fio Emana® com minerais bioativos',
+      'Conforto térmico e respirabilidade para treinos',
+      'Auxilia na redução da fadiga muscular',
+      'Propriedades preservadas mesmo após lavagens',
+    ],
+    sizes: ['Consulte grade de tamanhos (P ao GG)'],
   },
   {
     id: 'top-fitness-tradicional',
@@ -541,8 +768,14 @@ export const EKO7_PRODUCTS: Eko7Product[] = [
     categoryLabel: 'Linha Fitness',
     image: './images/eko7/top-fitness-tradicional.jpg',
     description:
-      'Modelo tradicional com alças largas que distribuem a pressão nos ombros com total segurança para treinos de qualquer intensidade.',
-    highlights: ['Alças largas anti-pressão', 'Bojo removível', 'Termorregulação corporal', 'Toque suave que não causa atrito'],
+      'Top esportivo de modelagem tradicional desenvolvido com Fio Emana® (infravermelho longo), garantindo sustentação confortável e termorregulação corporal nas atividades físicas.',
+    highlights: [
+      'Modelagem tradicional de ótimo caimento e sustentação',
+      'Fio inteligente Emana® com infravermelho longo',
+      'Conforto térmico e toque suave na pele',
+      'Tecnologia permanente no DNA do fio',
+    ],
+    sizes: ['Consulte grade de tamanhos (P ao GG)'],
   },
   {
     id: 'legging-feminina-lisa',
@@ -551,18 +784,30 @@ export const EKO7_PRODUCTS: Eko7Product[] = [
     categoryLabel: 'Linha Fitness',
     image: './images/eko7/legging-feminina-lisa.jpg',
     description:
-      'Legging de cintura alta com toque acetinado, efeito modelador e fio bioativo que estimula a síntese de colágeno e reduz a celulite durante o uso contínuo.',
-    highlights: ['Cós alto duplo anatômico', 'Zero transparência garantida', 'Tecnologia de infravermelho no fio têxtil', 'Auxilia na recuperação muscular pós-treino'],
+      'Legging lisa versátil confeccionada com Fio Emana®, oferecendo toque suave, modelagem confortável e benefícios do infravermelho longo para microcirculação, elasticidade da pele e treinos.',
+    highlights: [
+      'Tecnologia Fio Emana® com minerais bioativos',
+      'Estimula a microcirculação e melhora a elasticidade da pele',
+      'Auxilia na redução da fadiga e recuperação muscular',
+      'Visual liso versátil para academia e dia a dia',
+    ],
+    sizes: ['Consulte grade de tamanhos (P ao GG)'],
   },
   {
     id: 'blusa-manga-longa',
-    name: 'Blusa Manga Longa Fitness',
+    name: 'Blusa Manga Longa',
     category: 'linha-fitness',
     categoryLabel: 'Linha Fitness',
     image: './images/eko7/blusa-manga-longa.jpg',
     description:
-      'Proteção térmica leve e tecnologia infravermelha para treinos em dias amenos ou para uso pós-exercício, promovendo conforto contínuo.',
-    highlights: ['Proteção térmica com respirabilidade', 'Toque macio de segunda pele', 'Costuras planas anti-atrito', 'Promove bem-estar e alívio de tensões'],
+      'Blusa esportiva de manga longa em tecido com Fio Emana®, combinando leveza, conforto térmico e os benefícios dos raios infravermelhos longos durante exercícios ou uso diário.',
+    highlights: [
+      'Confeccionada com Fio Emana® (infravermelho longo)',
+      'Conforto térmico com alta respirabilidade',
+      'Toque macio e excelente liberdade de movimento',
+      'Benefícios mantidos após diversas lavagens',
+    ],
+    sizes: ['Consulte grade de tamanhos (P ao GG)'],
   },
   {
     id: 'blusa-unissex-34',
@@ -571,48 +816,94 @@ export const EKO7_PRODUCTS: Eko7Product[] = [
     categoryLabel: 'Linha Fitness',
     image: './images/eko7/blusa-unissex-34.jpg',
     description:
-      'Modelagem versátil unissex com manga 3/4, perfeita para práticas esportivas leves, caminhadas e uso casual diário.',
-    highlights: ['Modelagem unissex confortável', 'Comprimento de manga 3/4 versátil', 'Tecido inteligente antibacteriano', 'Disponível em diversas cores'],
+      'Modelagem unissex com manga 3/4 produzida com o fio inteligente Emana®, oferecendo praticidade, respirabilidade e bem-estar para atividades físicas leves ou rotina cotidiana.',
+    highlights: [
+      'Modelagem unissex versátil com manga 3/4',
+      'Fio inteligente Emana® com infravermelho longo',
+      'Tecido leve, respirável e de toque agradável',
+      'Propriedades permanentes nas lavagens',
+    ],
+    sizes: ['Consulte grade de tamanhos (P ao GG)'],
   },
   {
     id: 'legging-feminina',
-    name: 'Legging Feminina Detalhe',
+    name: 'Legging Feminina',
     category: 'linha-fitness',
     categoryLabel: 'Linha Fitness',
     image: './images/eko7/legging-feminina.jpg',
     description:
-      'Calça legging de alta compressão com recortes que valorizam as curvas do corpo com elegância e apoio muscular reforçado.',
-    highlights: ['Recortes estratégicos modeladores', 'Elasticidade multidirecional', 'Estimula a microcirculação periférica', 'Excelente retenção de formato'],
+      'Legging feminina da Linha Fitness Eko\'7 desenvolvida com Fio Emana®, unindo sustentação, conforto ergonômico e ação do infravermelho longo para melhor desempenho e recuperação muscular.',
+    highlights: [
+      'Fio inteligente Emana® com minerais bioativos',
+      'Modelagem anatômica com ótima sustentação',
+      'Estimula a microcirculação e reduz a fadiga muscular',
+      'Alta durabilidade e elasticidade',
+    ],
+    sizes: ['Consulte grade de tamanhos (P ao GG)'],
   },
   {
     id: 'macacao-manga-curta',
-    name: 'Macacão Fitness Manga Curta',
+    name: 'Macacão Manga Curta',
     category: 'linha-fitness',
     categoryLabel: 'Linha Fitness',
     image: './images/eko7/macacao-manga-curta.jpg',
     description:
-      'Peça única prática e elegante para treinos completos, com modelagem ajustada que oferece segurança e liberdade absoluta de movimentos.',
-    highlights: ['Peça única moderna e sem ajustes incômodos', 'Tecido de alta gramatura com elasticidade', 'Fio terapêutico inteligente', 'Zíper frontal reforçado'],
+      'Peça única esportiva de manga curta confeccionada com Fio Emana®, oferecendo modelagem ajustada, praticidade, respirabilidade e ação contínua do infravermelho longo.',
+    highlights: [
+      'Peça única modeladora com manga curta',
+      'Tecnologia Fio Emana® em toda a peça',
+      'Liberdade de movimentos com sustentação confortável',
+      'Auxilia na performance e recuperação pós-treino',
+    ],
+    sizes: ['Consulte grade de tamanhos (P ao GG)'],
   },
   {
     id: 'macacao-manga-longa',
-    name: 'Macacão Fitness Manga Longa',
+    name: 'Macacão Manga Longa',
     category: 'linha-fitness',
     categoryLabel: 'Linha Fitness',
     image: './images/eko7/macacao-manga-longa.jpg',
     description:
-      'Cobertura corporal completa para práticas esportivas e yoga, proporcionando aquecimento muscular homogêneo e conforto ergonômico.',
-    highlights: ['Cobertura total do corpo com ação terapêutica', 'Acelera o aquecimento muscular', 'Sensação de aconchego térmico', 'Design moderno e sofisticado'],
+      'Macacão esportivo de manga longa com Fio Emana®, proporcionando cobertura completa, conforto térmico equilibrado e os benefícios bioativos do infravermelho longo em todo o corpo.',
+    highlights: [
+      'Cobertura completa com tecnologia Fio Emana®',
+      'Conforto térmico e elasticidade para treinos e yoga',
+      'Auxilia na circulação e redução da fadiga muscular',
+      'Propriedades permanentes no tecido',
+    ],
+    sizes: ['Consulte grade de tamanhos (P ao GG)'],
+  },
+  {
+    id: 'macaquinho-eko7',
+    name: 'Macaquinho Eko\'7',
+    category: 'linha-fitness',
+    categoryLabel: 'Linha Fitness',
+    image: './images/eko7/macaquinho-eko7.jpg',
+    description:
+      'Macaquinho esportivo em peça única modeladora com tecnologia de infravermelho longo do Fio Emana®, unindo praticidade, ventilação e sustentação para treinos intensos ou leves.',
+    highlights: [
+      'Peça única prática e modeladora',
+      'Desenvolvido com Fio inteligente Emana®',
+      'Conforto, ventilação e apoio à recuperação muscular',
+      'Propriedades bioativas duradouras após lavagens',
+    ],
+    sizes: ['Consulte grade de tamanhos (P ao GG)'],
   },
   {
     id: 'macaquinho-manga-longa-shorts',
-    name: 'Macaquinho Fitness Manga Longa Shorts',
+    name: 'Macaquinho Manga Longa Shorts',
     category: 'linha-fitness',
     categoryLabel: 'Linha Fitness',
     image: './images/eko7/macaquinho-manga-longa-shorts.jpg',
     description:
-      'Combinação de manga longa com comprimento shorts, ideal para treinos funcionais, dança e pilates em ambientes climatizados.',
-    highlights: ['Estilo contemporâneo exclusivo', 'Corte shorts com barra anti-deslizamento', 'Tecido com tecnologia de biocerâmica', 'Máxima mobilidade'],
+      'Macaquinho que combina manga longa com comprimento shorts em tecido com Fio Emana®, ideal para treinos funcionais, pilates e atividades físicas com máxima mobilidade.',
+    highlights: [
+      'Design moderno combinando manga longa e shorts',
+      'Tecnologia Fio Emana® com infravermelho longo',
+      'Excelente mobilidade e conforto térmico',
+      'Auxilia na recuperação muscular pós-treino',
+    ],
+    sizes: ['Consulte grade de tamanhos (P ao GG)'],
   },
   {
     id: 'regata-feminina',
@@ -621,264 +912,435 @@ export const EKO7_PRODUCTS: Eko7Product[] = [
     categoryLabel: 'Linha Fitness',
     image: './images/eko7/regata-feminina.jpg',
     description:
-      'Regata leve com caimento solto e tecido arejado para quem busca frescor e mobilidade durante os exercícios mais intensos.',
-    highlights: ['Tecido ultra leve e respirável', 'Secagem instantânea do suor', 'Decote discreto e confortável', 'Tratamento antibolor e antiodor'],
+      'Regata feminina leve e respirável confeccionada com Fio Emana®, oferecendo frescor, caimento confortável e os benefícios do infravermelho longo durante os exercícios.',
+    highlights: [
+      'Tecido leve, respirável e confortável',
+      'Tecnologia Fio Emana® com minerais bioativos',
+      'Liberdade de movimentos para treinos e caminhadas',
+      'Propriedades mantidas após lavagens',
+    ],
+    sizes: ['Consulte grade de tamanhos (P ao GG)'],
   },
   {
     id: 'regata-feminina-fitness',
-    name: 'Regata Feminina Fitness Nadador',
+    name: 'Regata Feminina Fitness',
     category: 'linha-fitness',
     categoryLabel: 'Linha Fitness',
     image: './images/eko7/regata-feminina-fitness.jpg',
     description:
-      'Regata esportiva com recorte anatômico cavado que acompanha a linha do corpo sem prender os movimentos dos ombros e escápulas.',
-    highlights: ['Corte cavado ideal para treinos de membros superiores', 'Toque sedoso com propriedades bioativas', 'Alta durabilidade após lavagens', 'Estilo esportivo moderno'],
+      'Regata esportiva feminina desenvolvida com Fio Emana®, aliando modelagem anatômica para práticas esportivas, toque suave e tecnologia de infravermelho longo.',
+    highlights: [
+      'Modelagem fitness confortável para treinos',
+      'Fio inteligente Emana® com infravermelho longo',
+      'Toque macio e excelente respirabilidade',
+      'Alta durabilidade mesmo após inúmeras lavagens',
+    ],
+    sizes: ['Consulte grade de tamanhos (P ao GG)'],
+  },
+  {
+    id: 'regata-masculina',
+    name: 'Regata Masculina',
+    category: 'linha-fitness',
+    categoryLabel: 'Linha Fitness',
+    image: './images/eko7/regata-masculina.jpg',
+    description:
+      'Regata masculina leve, respirável e tecnológica confeccionada com Fio Emana®, desenvolvida para proporcionar conforto térmico e alta performance nos treinos.',
+    highlights: [
+      'Modelagem masculina leve e respirável',
+      'Tecnologia Fio Emana® com infravermelho longo',
+      'Conforto térmico e redução da fadiga muscular',
+      'Propriedades do fio preservadas após lavagens',
+    ],
+    sizes: ['Consulte grade de tamanhos (P ao GG)'],
+  },
+  {
+    id: 'shorts-feminino',
+    name: 'Shorts Feminino',
+    category: 'linha-fitness',
+    categoryLabel: 'Linha Fitness',
+    image: './images/eko7/shorts-feminino.jpg',
+    description:
+      'Shorts feminino projetado para sustentar e modelar durante os treinos, unindo liberdade de movimentos aos benefícios dos minerais bioativos do Fio Emana®.',
+    highlights: [
+      'Sustentação e modelagem confortável para treinos',
+      'Confeccionado com Fio inteligente Emana®',
+      'Estimula a microcirculação e ajuda na recuperação muscular',
+      'Leveza e respirabilidade para qualquer atividade',
+    ],
+    sizes: ['Consulte grade de tamanhos (P ao GG)'],
+  },
+  {
+    id: 'shorts-saia',
+    name: 'Shorts Saia',
+    category: 'linha-fitness',
+    categoryLabel: 'Linha Fitness',
+    image: './images/eko7/shorts-saia.jpg',
+    description:
+      'Shorts-saia esportivo que une a praticidade e a segurança do short interno ao visual versátil da saia, produzido com Fio Emana® para conforto em academia ou esportes ao ar livre.',
+    highlights: [
+      'Conforto do short interno com a versatilidade da saia',
+      'Tecnologia Fio Emana® com infravermelho longo',
+      'Ideal para academia, corrida e esportes ao ar livre',
+      'Propriedades permanentes mesmo após lavagens',
+    ],
+    sizes: ['Consulte grade de tamanhos (P ao GG)'],
   },
 
   // ==========================================
   // 8. LINHA ÍNTIMA (2 PRODUTOS OFICIAIS EKO'7)
   // ==========================================
   {
-    id: 'calcinha-terapeutica',
-    name: 'Calcinha Terapêutica Eko\'7',
+    id: 'calcinha',
+    name: 'Calcinha',
     category: 'linha-intima',
     categoryLabel: 'Linha Íntima',
     image: './images/eko7/calcinha.jpg',
     description:
-      'Lingerie funcional confeccionada com tecido inteligente e pastilhas magnéticas posicionadas para auxiliar no bem-estar pélvico e microcirculação.',
-    highlights: ['Modelagem anatômica que não marca sob a roupa', 'Tecido respirável e antialérgico', 'Pastilhas magnéticas de baixa intensidade', 'Sensação prolongada de conforto diário'],
+      'Peça íntima confortável em tecido macio com tecnologias de magnetos e infravermelho longo Eko\'7, voltada ao autocuidado, circulação local e alívio de desconfortos do período menstrual. Contraindicada para portadores de marcapasso.',
+    highlights: [
+      'Tecido macio com foco em conforto e autocuidado',
+      'Tecnologias de magnetos e infravermelho longo integradas',
+      'Auxilia na circulação local e bem-estar diário',
+      'Disponível em cores neutras (preto e bege) — contraindicação: marcapasso',
+    ],
+    sizes: ['P', 'M', 'G', 'GG', 'EXG (consulte disponibilidade)'],
   },
   {
-    id: 'sutia-terapeutico',
-    name: 'Sutiã Terapêutico Eko\'7',
+    id: 'sutia',
+    name: 'Sutiã',
     category: 'linha-intima',
     categoryLabel: 'Linha Íntima',
     image: './images/eko7/sutia.jpg',
     description:
-      'Sutiã sem aros rígidos, com alças largas acolchoadas e pastilhas bioenergéticas que aliviam a tensão dos ombros e da musculatura dorsal.',
-    highlights: ['Sem aros de metal desconfortáveis', 'Alças acolchoadas que não machucam', 'Apoio terapêutico nas costas e escápulas', 'Fechamento frontal ou traseiro prático'],
+      'Sutiã desenvolvido em tecido macio com sustentação confortável e tecnologias de magnetos e infravermelho longo Eko\'7 para o bem-estar no uso diário. Contraindicado para portadores de marcapasso.',
+    highlights: [
+      'Sustentação confortável em tecido macio e agradável',
+      'Tecnologias de magnetos e infravermelho longo integradas',
+      'Desenvolvido para o autocuidado e conforto diário',
+      'Cores neutras disponíveis — contraindicação: marcapasso',
+    ],
+    sizes: ['P', 'M', 'G', 'GG', 'EXG (consulte disponibilidade)'],
   },
 
   // ==========================================
   // 9. LINHA PET (3 PRODUTOS OFICIAIS EKO'7)
   // ==========================================
   {
-    id: 'dreams-pet-slim',
-    name: 'Colchão Dreams Pet Modelo Slim',
+    id: 'dreams-pet-modelo-slim',
+    name: 'Dreams Pet Modelo Slim',
     category: 'linha-pet',
     categoryLabel: 'Linha Pet',
     image: './images/eko7/dreams-pet-slim.jpg',
     description:
-      'Caminha ortopédica para cães e gatos com perfilado terapêutico, pastilhas magnéticas e tecido impermeável de fácil higienização.',
-    highlights: ['Protege a coluna e articulações dos pets', 'Tecido impermeável resistente a arranhões', 'Capa removível com zíper para lavagem', 'Pastilhas de magnetos e infravermelho longo'],
-    sizes: ['P (50 x 60cm)', 'M (60 x 80cm)', 'G (70 x 100cm)'],
+      'Cama para pets desenvolvida com enchimento em espuma de alto padrão Eko\'7, oferecendo descanso ergonômico, conforto térmico e facilidade de higienização para cães e gatos.',
+    highlights: [
+      'Enchimento em espuma de alto padrão Eko\'7',
+      'Conforto ergonômico para o descanso dos pets',
+      'Fácil higienização no dia a dia',
+      'Consulte tamanhos e cores disponíveis',
+    ],
+    sizes: ['Consulte medidas disponíveis (P, M, G)'],
   },
   {
     id: 'puff-pet',
-    name: 'Puff Pet Eko\'7',
+    name: 'Puff Pet',
     category: 'linha-pet',
     categoryLabel: 'Linha Pet',
     image: './images/eko7/puff-pet.jpg',
     description:
-      'Almofada fofa e aconchegante preenchida com espumas nobres Eko\'7 picadas, proporcionando aconchego térmico imediato para o seu animal.',
-    highlights: ['Enchimento macio de alta densidade', 'Bordas elevadas acolhedoras', 'Fundo antiderrapante', 'Ideal para filhotes e pets idosos'],
-    sizes: ['Médio (70cm diâmetro)', 'Grande (90cm diâmetro)'],
+      'Puff aconchegante desenvolvido especialmente para o descanso dos animais de estimação, com preenchimento em espuma de qualidade Eko\'7 e toque macio.',
+    highlights: [
+      'Conforto acolhedor pensado para cães e gatos',
+      'Preenchimento com espumas de padrão Eko\'7',
+      'Design prático que harmoniza com a casa',
+      'Consulte tamanhos e cores disponíveis',
+    ],
+    sizes: ['Consulte medidas disponíveis'],
   },
   {
-    id: 'dreams-pet-plus',
-    name: 'Colchão Dreams Pet Modelo Plus',
+    id: 'dreams-pet-modelo-plus',
+    name: 'Dreams Pet Modelo Plus',
     category: 'linha-pet',
     categoryLabel: 'Linha Pet',
     image: './images/eko7/dreams-pet-plus.jpg',
     description:
-      'Versão reforçada com laterais estofadas tipo berço e colchão interno ortopédico com infravermelho longo para pets de médio e grande porte.',
-    highlights: ['Laterais altas que servem de apoio para a cabeça', 'Colchão ortopédico interno espesso', 'Excelente isolamento do frio do chão', 'Durabilidade máxima para uso intenso'],
-    sizes: ['M (70 x 80cm)', 'G (80 x 100cm)', 'GG (90 x 120cm)'],
+      'Versão Plus da linha Dreams Pet com laterais estofadas e estrutura acolhedora em espuma de alto padrão Eko\'7, oferecendo ainda mais conforto e apoio para o descanso do seu pet.',
+    highlights: [
+      'Laterais estofadas acolhedoras para apoio do pet',
+      'Espuma de alto padrão de fabricação Eko\'7',
+      'Conforto e isolamento térmico do chão',
+      'Consulte tamanhos e revestimentos disponíveis',
+    ],
+    sizes: ['Consulte medidas disponíveis (P, M, G)'],
   },
 
   // ==========================================
   // 10. LINHA TÊXTIL (17 PRODUTOS OFICIAIS EKO'7)
   // ==========================================
   {
-    id: 'edredom-percal-300',
-    name: 'Edredom Percal Acetinado - 300 Fios',
+    id: 'edredom-percal-acetinado-300-fios',
+    name: 'Edredom Percal Acetinado - 300 fios',
     category: 'linha-textil',
     categoryLabel: 'Linha Têxtil',
     image: './images/eko7/edredom-percal-300.jpg',
     description:
-      'Toque sedoso incomparável em 100% algodão egípcio com acabamento acetinado de 300 fios, manta interna térmica que mantém a temperatura perfeita.',
-    highlights: ['Tecido 100% Algodão 300 fios acetinado', 'Manta interna com toque de plumas', 'Acabamento matelassado geométrico', 'Hipoalergênico e respirável'],
-    sizes: ['Solteiro', 'Casal', 'Queen', 'King'],
+      'Edredom em percal acetinado 300 fios 100% algodão, oferecendo toque extra macio acetinado, respirabilidade para termorregulação corporal e alta durabilidade.',
+    highlights: [
+      'Percal Acetinado 300 fios 100% algodão',
+      'Toque extra macio e acabamento acetinado',
+      'Excelente respirabilidade e alta durabilidade',
+      'Disponível de Solteiro a King',
+    ],
+    sizes: BEDDING_SIZES,
   },
   {
-    id: 'jogo-lencol-percal-300',
-    name: 'Jogo de Lençol Percal Acetinado - 300 Fios',
+    id: 'jogo-de-lencol-percal-acetinado-300-fios',
+    name: 'Jogo de Lençol Percal Acetinado - 300 fios',
     category: 'linha-textil',
     categoryLabel: 'Linha Têxtil',
     image: './images/eko7/jogo-de-lencol-percal-acetinado-300-fios.jpg',
     description:
-      'Lençol de elástico para colchões de até 40 cm de altura acompanhado de sobrelençol com vira bordada e fronhas com abas nos quatro lados.',
-    highlights: ['Vira bordada elegante', 'Elástico reforçado em toda a borda', 'Toque fresco que não esquenta', 'Resistente a bolinhas (anti-pilling)'],
-    sizes: ['Solteiro', 'Casal', 'Queen', 'King'],
+      'Jogo de lençol confeccionado em percal acetinado 300 fios com toque extra macio, frescor e alta durabilidade para complementar a cama com sofisticação.',
+    highlights: [
+      'Percal Acetinado 300 fios de toque extra macio',
+      'Alta durabilidade e excelente acabamento',
+      'Sensação fresca e confortável ao deitar',
+      'Disponível em diversas medidas de cama',
+    ],
+    sizes: BEDDING_SIZES,
   },
   {
-    id: 'protetor-colchao-impermeavel',
-    name: 'Protetor de Colchão Impermeável Respirável',
+    id: 'protetor-de-colchao',
+    name: 'Protetor de colchão',
     category: 'linha-textil',
     categoryLabel: 'Linha Têxtil',
     image: './images/eko7/protetor-de-colchao.jpg',
     description:
-      'Membrana microporosa de última geração que bloqueia 100% dos líquidos e ácaros sem fazer barulho plástico nem reter calor.',
-    highlights: ['100% Impermeável e silencioso', 'Membrana respirável inteligente', 'Laterais com elástico para abraçar o colchão', 'Pode ser lavado em máquina'],
+      'Protetor impermeável projetado para evitar a passagem de umidade e líquidos, o acúmulo de poeira e a proliferação de ácaros, preservando a higiene e durabilidade do colchão.',
+    highlights: [
+      'Impermeável contra líquidos e umidade',
+      'Evita acúmulo de poeira e proliferação de ácaros',
+      'Preserva a higiene e prolonga a vida útil do colchão',
+      'Prático de vestir e higienizar',
+    ],
     sizes: MATTRESS_SIZES,
   },
   {
-    id: 'capa-protetora-travesseiro',
-    name: 'Capa Protetora de Travesseiro Impermeável',
+    id: 'capa-protetora-de-travesseiro',
+    name: 'Capa protetora de travesseiro',
     category: 'linha-textil',
     categoryLabel: 'Linha Têxtil',
     image: './images/eko7/capa-protetora-de-travesseiro.jpg',
     description:
-      'Proteção completa com zíper para manter seus travesseiros sempre higienizados, sem manchas e livres de alérgenos.',
-    highlights: ['Fechamento com zíper invisível', 'Barreira contra ácaros, bactérias e fungos', 'Toque suave que não altera a maciez do travesseiro', 'Lavagem rápida'],
+      'Confeccionada em 100% poliéster com tecnologia malha gel, possui película impermeável e respirável que protege o travesseiro contra líquidos, poeira e ácaros.',
+    highlights: [
+      '100% poliéster com tecnologia malha gel',
+      'Película impermeável e respirável',
+      'Proteção eficiente contra poeira e ácaros',
+      'Mantém o travesseiro sempre limpo e conservado',
+    ],
   },
   {
-    id: 'coberdrom-sherpa-dupla-face',
-    name: 'Coberdrom Dupla Face com Pele de Carneiro',
+    id: 'coberdrom',
+    name: 'Coberdrom',
     category: 'linha-textil',
     categoryLabel: 'Linha Têxtil',
     image: './images/eko7/coberdrom.jpg',
     description:
-      'A união perfeita do cobertor sherpa felpudo com o volume fofo de um edredom premium. Máximo aquecimento nos dias mais frios.',
-    highlights: ['Lado superior aveludado e inferior em sherpa macia', 'Aquecimento térmico potente para o inverno', 'Não solta pelos', 'Cores nobres e acolhedoras'],
+      'Produto dupla face que une o aconchego de um cobertor felpudo em tecido Sherpa de um lado e a maciez de um edredom do outro, ideal para noites mais frias.',
+    highlights: [
+      'Dupla face: um lado em tecido Sherpa felpudo e outro em edredom',
+      'Excelente isolamento térmico para dias frios',
+      'Toque macio e aconchegante',
+      'Consulte cores e tamanhos disponíveis',
+    ],
     sizes: ['Casal', 'Queen', 'King'],
   },
   {
-    id: 'jogo-toalhas-banho-algodao',
-    name: 'Jogo de Toalhas de Banho Fio Penteado',
+    id: 'jogo-de-toalhas',
+    name: 'Jogo de Toalhas',
     category: 'linha-textil',
     categoryLabel: 'Linha Têxtil',
     image: './images/eko7/jogo-de-toalhas.jpg',
     description:
-      'Gramatura generosa de 500g/m² em puro algodão fio penteado, oferecendo secagem ultrarrápida e maciez felpuda duradoura.',
-    highlights: ['Algodão puro 500g/m²', 'Absorção imediata desde o primeiro uso', 'Barra decorativa em jacquard elegante', 'Kit com toalhas de banho, rosto e piso'],
+      'Jogo de toalhas 100% algodão desenvolvido para proporcionar alta maciez, excelente poder de absorção e durabilidade no pós-banho.',
+    highlights: [
+      'Composição 100% algodão',
+      'Alta maciez e excelente absorção',
+      'Qualidade e durabilidade da Linha Têxtil Eko\'7',
+      'Consulte opções de cores disponíveis',
+    ],
   },
   {
-    id: 'roupao-eko7',
-    name: 'Roupão Eko\'7 Veludo Plush',
+    id: 'roupao',
+    name: 'Roupão',
     category: 'linha-textil',
     categoryLabel: 'Linha Têxtil',
     image: './images/eko7/roupao.jpg',
     description:
-      'Roupão unissex quentinho e aconchegante, confeccionado em plush veludo com bolsos frontais e faixa de ajuste na cintura.',
-    highlights: ['Plush aveludado e envolvente', 'Fácil de lavar e secagem rápida', 'Corte elegante com gola xale', 'Disponível nos tamanhos M e G'],
+      'Disponível em dois modelos, o Roupão Eko\'7 é quentinho, aconchegante, fácil de lavar e possui rápida secagem para o máximo conforto no pós-banho e descanso em casa.',
+    highlights: [
+      'Disponível em dois modelos',
+      'Quentinho e aconchegante para o pós-banho',
+      'Fácil de lavar e com secagem rápida',
+      'Consulte tamanhos e cores disponíveis',
+    ],
   },
   {
     id: 'almofadas-versatile',
-    name: 'Almofadas Versatile Ecológicas',
+    name: 'Almofadas Versatile',
     category: 'linha-textil',
     categoryLabel: 'Linha Têxtil',
     image: './images/eko7/almofadas-versatile.jpg',
     description:
-      'Conceito ecológico sustentável com aproveitamento total de nobres tecidos e espumas da fábrica Eko\'7, combinando com o décor do quarto.',
-    highlights: ['Conceito de desperdício zero sustentável', 'Design que coordena com os colchões da marca', 'Enchimento elástico e firme', 'Acabamento primoroso'],
+      'Desenvolvidas sob conceito ecológico com foco na eliminação total de resíduos, combinando estética acolhedora e harmonia visual com os colchões Eko\'7.',
+    highlights: [
+      'Conceito ecológico com eliminação de resíduos',
+      'Harmoniza perfeitamente com os colchões Eko\'7',
+      'Toque confortável e acabamento cuidadoso',
+      'Consulte cores e combinações disponíveis',
+    ],
   },
   {
-    id: 'edredom-classic-100-algodao',
-    name: 'Edredom 100% Algodão Classic',
+    id: 'edredom',
+    name: 'Edredom',
     category: 'linha-textil',
     categoryLabel: 'Linha Têxtil',
     image: './images/eko7/edredom.jpg',
     description:
-      'Edredom leve e respirável em 100% algodão poroso que auxilia na termorregulação natural durante as noites de meia-estação.',
-    highlights: ['Puro algodão respirável', 'Costura matelassê que mantém o enchimento fixo', 'Suavidade ao toque', 'Cores neutras e elegantes'],
-    sizes: ['Solteiro', 'Casal', 'Queen', 'King'],
+      'Edredom 100% algodão macio, poroso e respirável, favorecendo a termorregulação corporal para noites confortáveis em qualquer estação.',
+    highlights: [
+      'Composição 100% algodão macio',
+      'Tecido poroso e respirável',
+      'Favorece a termorregulação corporal durante o sono',
+      'Disponível em diversas medidas',
+    ],
+    sizes: BEDDING_SIZES,
   },
   {
-    id: 'jogo-cama-classic',
-    name: 'Jogo de Cama Classic',
+    id: 'jogo-de-cama-classic',
+    name: 'Jogo de cama Classic',
     category: 'linha-textil',
     categoryLabel: 'Linha Têxtil',
     image: './images/eko7/jogo-de-cama-classic.jpg',
     description:
-      'Coleção em tons neutros atemporais, composição 100% algodão de excelente custo-benefício e durabilidade garantida.',
-    highlights: ['100% Algodão natural', 'Tons neutros clássicos', 'Fácil de passar', 'Inclui lençol com elástico, lençol superior e fronhas'],
-    sizes: MATTRESS_SIZES,
+      'Coleção em cores neutras atemporais com composição 100% algodão, unindo maciez, respirabilidade e facilidade para compor a decoração do dormitório.',
+    highlights: [
+      'Coleção em cores neutras e atemporais',
+      'Composição 100% algodão',
+      'Toque macio e respirável',
+      'Disponível de Solteiro a King',
+    ],
+    sizes: BEDDING_SIZES,
   },
   {
-    id: 'almofadas-decorativas-kit',
-    name: 'Kit Almofadas Decorativas Eko\'7',
+    id: 'almofadas-decorativas',
+    name: 'Almofadas Decorativas',
     category: 'linha-textil',
     categoryLabel: 'Linha Têxtil',
     image: './images/eko7/almofadas-decorativas.jpg',
     description:
-      'Kit de almofadas em tecido 100% poliéster preenchidas com espumas nobres de fabricação própria, ideais para sofás e camas.',
-    highlights: ['Kit decorativo harmonioso', 'Espuma resiliente que não amassa', 'Capa com zíper lavável', 'Cores sofisticadas'],
+      'Kit de almofadas decorativas confeccionado em tecido 100% poliéster e preenchido com espumas de fabricação própria Eko\'7 para maior conforto e durabilidade.',
+    highlights: [
+      'Tecido 100% poliéster de ótimo acabamento',
+      'Preenchimento com espumas de fabricação própria Eko\'7',
+      'Ideal para compor camas e ambientes de estar',
+      'Consulte cores disponíveis',
+    ],
   },
   {
-    id: 'jogo-cama-dubai',
-    name: 'Jogo de Cama Dubai Fio Penteado',
+    id: 'jogo-de-cama-dubai',
+    name: 'Jogo de cama Dubai',
     category: 'linha-textil',
     categoryLabel: 'Linha Têxtil',
     image: './images/eko7/jogo-de-cama-dubai.jpg',
     description:
-      'Estampas exclusivas inspiradas na arquitetura cosmopolita de Dubai, trabalhadas em cartela contemporânea de cores terrosas.',
-    highlights: ['Estampa geométrica elegante', 'Fio Penteado de toque extra macio', 'Acabamento premium nas costuras', 'Design exclusivo'],
+      'Estampas inspiradas na arquitetura contemporânea de Dubai em cartela sofisticada de cores terrosas, proporcionando aconchego e elegância ao quarto.',
+    highlights: [
+      'Estampas inspiradas na arquitetura de Dubai',
+      'Cartela sofisticada de cores terrosas',
+      'Toque macio e excelente acabamento',
+      'Disponível em tamanhos Casal, Queen e King',
+    ],
     sizes: ['Casal', 'Queen', 'King'],
   },
   {
-    id: 'jogo-cama-garden',
-    name: 'Jogo de Cama Garden Floral',
+    id: 'jogo-de-cama-garden',
+    name: 'Jogo de cama Garden',
     category: 'linha-textil',
     categoryLabel: 'Linha Têxtil',
     image: './images/eko7/jogo-de-cama-garden.jpg',
     description:
-      'Padronagem botânica suave que transmite calma e frescor natural ao quarto de dormir, confeccionada com algodão selecionado.',
-    highlights: ['Estampa floral relaxante', 'Fio Penteado 100% algodão', 'Cores resistentes à lavagem', 'Aconchego romântico'],
+      'Estampas florais suaves produzidas com Fio Penteado, trazendo delicadeza, frescor e toque macio para o dormitório.',
+    highlights: [
+      'Estampas florais suaves e acolhedoras',
+      'Produzido com Fio Penteado',
+      'Toque suave e excelente durabilidade',
+      'Disponível em tamanhos Casal, Queen e King',
+    ],
     sizes: ['Casal', 'Queen', 'King'],
   },
   {
-    id: 'jogo-cama-majestic',
-    name: 'Jogo de Cama Majestic',
+    id: 'jogo-de-cama-majestic',
+    name: 'Jogo de cama Majestic',
     category: 'linha-textil',
     categoryLabel: 'Linha Têxtil',
     image: './images/eko7/jogo-de-cama-majestic.jpg',
     description:
-      'Linha refinada em tons nobres com detalhes acetinados, perfeita para montar uma cama digna de hotel cinco estrelas.',
-    highlights: ['Elegância estilo hotel 5 estrelas', 'Acabamento acetinado brilhante e discreto', 'Toque extremamente suave na pele', 'Alta gramatura'],
+      'Linha refinada em tons neutros produzida com Fio Penteado, pensada para vestir a cama com elegância, maciez e conforto duradouro.',
+    highlights: [
+      'Linha refinada em tons neutros',
+      'Produzido com Fio Penteado',
+      'Toque extremamente suave e agradável',
+      'Disponível em tamanhos Casal, Queen e King',
+    ],
     sizes: ['Casal', 'Queen', 'King'],
   },
   {
     id: 'manta-em-plush',
-    name: 'Manta em Plush Velvet',
+    name: 'Manta em Plush',
     category: 'linha-textil',
     categoryLabel: 'Linha Têxtil',
     image: './images/eko7/manta-em-plush.jpg',
     description:
-      'Manta leve, quente e macia com toque aveludado, ideal para relaxar no sofá assistindo TV ou como peseira decorativa aos pés da cama.',
-    highlights: ['Toque aveludado ultra suave', 'Leve e de aquecimento rápido', 'Fácil higienização e secagem rápida', 'Cores elegantes'],
-    sizes: ['1,50 x 2,00m', '2,20 x 2,40m'],
+      'Confeccionada em tecido 100% poliéster de toque aveludado e aconchegante, com fácil higienização e rápida secagem para uso na cama ou no sofá.',
+    highlights: [
+      'Tecido 100% poliéster de toque aveludado',
+      'Fácil higienização e rápida secagem',
+      'Leve, macia e quentinha',
+      'Consulte medidas e cores disponíveis',
+    ],
   },
   {
-    id: 'jogo-cama-estocolmo',
-    name: 'Jogo de Cama Estocolmo Escandinavo',
+    id: 'jogo-de-cama-estocolmo',
+    name: 'Jogo de cama Estocolmo',
     category: 'linha-textil',
     categoryLabel: 'Linha Têxtil',
     image: './images/eko7/jogo-de-cama-estocolmo.jpg',
     description:
-      'Estilo escandinavo minimalista com listras sutis e tons sóbrios, combinando modernidade com a naturalidade do puro algodão.',
-    highlights: ['Design nórdico minimalista', 'Fio Penteado suave e durável', 'Não forma bolinhas', 'Elegância clean'],
+      'Design elegante em cores neutras produzido com Fio Penteado, unindo visual minimalista, maciez e qualidade para o descanso diário.',
+    highlights: [
+      'Design elegante em cores neutras',
+      'Produzido com Fio Penteado',
+      'Maciez e durabilidade para o uso diário',
+      'Disponível em tamanhos Casal, Queen e King',
+    ],
     sizes: ['Casal', 'Queen', 'King'],
   },
   {
-    id: 'kit-colcha-matelasse',
-    name: 'Kit Colcha Matelassê com Porta-Fronhas',
+    id: 'kit-colcha',
+    name: 'Kit Colcha',
     category: 'linha-textil',
     categoryLabel: 'Linha Têxtil',
     image: './images/eko7/kit-colcha.jpg',
     description:
-      'Composto por 1 colcha matelassada e 2 porta-fronhas com abas. Veste a cama com caimento impecável e praticidade para o dia a dia.',
-    highlights: ['Kit completo de 3 peças', 'Matelassê resistente', 'Fácil de arrumar e passar', 'Caimento perfeito nas laterais da cama'],
+      'Composto por 03 peças (01 colcha e 02 porta-fronhas), com opção de adicionar almofadas coordenadas para completar a composição da cama.',
+    highlights: [
+      'Composto por 03 peças (01 colcha e 02 porta-fronhas)',
+      'Opção de adicionar almofadas coordenadas sob consulta',
+      'Caimento elegante e praticidade no dia a dia',
+      'Disponível em tamanhos Casal, Queen e King',
+    ],
     sizes: ['Casal', 'Queen', 'King'],
   },
 
@@ -892,36 +1354,33 @@ export const EKO7_PRODUCTS: Eko7Product[] = [
     categoryLabel: 'Puff',
     image: './images/eko7/puff-eko7.jpg',
     description:
-      'Puff ergonômico fabricado com 100% espumas nobres de densidade calibrada e capa aveludada removível em veludo de alto padrão.',
-    highlights: ['Estrutura 100% espuma própria Eko\'7', 'Capa removível e lavável', 'Disponível nos tamanhos P, M e G', 'Cores elegantes em Bege e Azul'],
+      'Fabricado 100% em espuma de produção própria Eko\'7 com revestimento em veludo removível, disponível nos tamanhos P, M e G nas cores Azul e Bege.',
+    highlights: [
+      '100% espuma de produção própria Eko\'7',
+      'Revestimento em veludo com capa removível',
+      'Disponível nos tamanhos P, M e G',
+      'Cores disponíveis: Azul e Bege',
+    ],
+    sizes: ['P', 'M', 'G'],
   },
 
   // ==========================================
-  // 12. TAPETE (1 PRODUTO OFICIAL EKO'7)
+  // 12. TRAVESSEIRO (3 PRODUTOS OFICIAIS EKO'7)
   // ==========================================
   {
-    id: 'tapete-terapeutico-eko7',
-    name: 'Tapete Terapêutico Eko\'7',
-    category: 'tapete',
-    categoryLabel: 'Tapete',
-    image: './images/eko7/manta-quantica.jpg',
-    description:
-      'Tapete terapêutico inovador projetado para ambientes de relaxamento, integrando tecnologia de infravermelho longo e campo magnético para alívio do estresse diário.',
-    highlights: ['Tecnologias bioenergéticas exclusivas Eko\'7', 'Fibras nobres e de fácil manutenção', 'Base antiderrapante com isolamento térmico', 'Consulte disponibilidade sob encomenda'],
-  },
-
-  // ==========================================
-  // 13. TRAVESSEIRO (3 PRODUTOS OFICIAIS EKO'7)
-  // ==========================================
-  {
-    id: 'travesseiro-viscoelastico',
-    name: 'Travesseiro Viscoelástico',
+    id: 'travesseiro-viscoelastico-adulto',
+    name: 'Travesseiro Viscoelástico Adulto',
     category: 'travesseiro',
     categoryLabel: 'Travesseiro',
     image: './images/eko7/travesseiro-viscoelastico.png',
     description:
-      'Espuma com memória que se molda exatamente ao contorno da cabeça e pescoço, aliviando tensões e equipada com pastilhas de magnetos e photon.',
-    highlights: ['Espuma viscoelástica moldável', 'Pastilhas de magnetos e infravermelho longo', 'Alívio para dores cervicais e torcicolos', 'Capa lavável com zíper'],
+      'Formato anatômico ergonômico produzido em espuma viscoelástica de poliuretano de produção própria Eko\'7, oferecendo alta resistência, resiliência e alinhamento cervical.',
+    highlights: [
+      'Formato anatômico ergonômico para apoio cervical',
+      'Espuma viscoelástica de poliuretano de produção própria Eko\'7',
+      'Alta resistência e excelente resiliência',
+      'Conforto que se adapta aos contornos de cabeça e pescoço',
+    ],
   },
   {
     id: 'travesseiro-soft',
@@ -930,141 +1389,241 @@ export const EKO7_PRODUCTS: Eko7Product[] = [
     categoryLabel: 'Travesseiro',
     image: './images/eko7/travesseiro-soft.jpg',
     description:
-      'Alta maciez e toque suave com suporte que abraça a cabeça, garantindo alinhamento cervical delicado para noites relaxantes.',
-    highlights: ['Toque extra suave envolvente', 'Espuma hipoalergênica respirável', 'Tratamento antibacteriano', 'Ideal para dormir de bruços ou costas'],
+      'Apresenta corpo mais alto que cede com suavidade mantendo o encaixe perfeito do pescoço, fabricado em espuma Confort de produção própria Eko\'7.',
+    highlights: [
+      'Corpo mais alto que cede com suavidade',
+      'Mantém o encaixe ergonômico perfeito do pescoço',
+      'Fabricado em espuma Confort própria Eko\'7',
+      'Toque macio e agradável para noites relaxantes',
+    ],
   },
   {
-    id: 'travesseiro-hugging',
-    name: 'Travesseiro Hugging',
+    id: 'travesseiro-de-corpo-hugging',
+    name: 'Travesseiro de Corpo Hugging',
     category: 'travesseiro',
     categoryLabel: 'Travesseiro',
     image: './images/eko7/travesseiro-hugging.jpg',
     description:
-      'Formato alongado para abraçar durante o repouso lateral, proporcionando suporte equilibrado para os braços, ombros e coluna dorsal.',
-    highlights: ['Formato anatômico alongado', 'Alinha a coluna dorsal ao dormir de lado', 'Pastilhas terapêuticas integradas', 'Capa com zíper removível'],
+      'Travesseiro de corpo projetado para apoio lateral e alinhamento ergonômico durante o sono, preenchido 100% com espuma de produção própria Eko\'7.',
+    highlights: [
+      'Apoio lateral completo para abraçar ao dormir',
+      'Auxilia no alinhamento ergonômico da coluna',
+      'Preenchido 100% com espuma própria Eko\'7',
+      'Conforto prolongado sem perder sustentação',
+    ],
   },
 
   // ==========================================
-  // 14. ACESSÓRIO (12 PRODUTOS OFICIAIS EKO'7)
+  // 13. ACESSÓRIO (14 PRODUTOS OFICIAIS EKO'7)
   // ==========================================
   {
     id: 'slim-hug',
-    name: 'Slim Hug — Apoio Corporal',
+    name: 'Slim Hug',
     category: 'acessorio',
     categoryLabel: 'Acessório',
     image: './images/eko7/slim-hug.png',
     description:
-      'Apoio anatômico compacto e versátil projetado para abraçar ou posicionar entre os joelhos, alinhando a lombar e a bacia ao dormir de lado.',
-    highlights: ['Alinhamento ortopédico de joelhos e quadril', 'Alivia tensões na coluna lombar', 'Espuma macia que não esquenta', 'Capa removível e lavável'],
+      'Apoio compacto e versátil projetado para abraçar ou posicionar entre os joelhos ao dormir de lado, contribuindo para o alinhamento ergonômico da postura.',
+    highlights: [
+      'Apoio compacto e versátil',
+      'Ideal para abraçar ou posicionar entre os joelhos ao dormir de lado',
+      'Auxilia no alinhamento postural da lombar e quadril',
+      'Espuma confortável de padrão Eko\'7',
+    ],
   },
   {
     id: 'garrafa-eko7',
-    name: 'Garrafa Eko\'7 com Corretor Magnético',
+    name: 'Garrafa Eko\'7',
     category: 'acessorio',
     categoryLabel: 'Acessório',
     image: './images/eko7/garrafa-eko7.jpg',
     description:
-      'Garrafa de vidro nobre com dispositivo de magnetos e infravermelho longo que atua na reestruturação molecular da água e neutralização do pH.',
-    highlights: ['Estrutura em vidro nobre com capa protetora', 'Corretor magnético e photon integrados', 'Favorece a hidratação celular', 'Livre de BPA e bisfenóis'],
+      'Garrafa de vidro ergonômica com detalhes protetores em silicone, equipada com Corretor Magnético (ímãs de neodímio) e Infravermelho para auxiliar no alinhamento das moléculas e neutralização do pH da água.',
+    highlights: [
+      'Garrafa de vidro com proteção ergonômica em silicone',
+      'Corretor Magnético e Infravermelho integrados',
+      'Auxilia no alinhamento molecular e neutralização do pH da água',
+      'Prática para acompanhar sua hidratação diária',
+    ],
   },
   {
     id: 'suporte-multiconforto',
-    name: 'Suporte Multiconforto Cunha Ergonômica',
+    name: 'Suporte Multiconforto',
     category: 'acessorio',
     categoryLabel: 'Acessório',
     image: './images/eko7/suporte-multiconforto.jpg',
     description:
-      'Almofada em formato de cunha para recostar confortavelmente na cama para leitura ou elevação terapêutica das pernas para melhora da circulação.',
-    highlights: ['Design em cunha multiuso', 'Alivia refluxo gastroesofágico e ronco', 'Promove alívio imediato nas pernas cansadas', 'Espuma de suporte firme e durável'],
+      'Encosto em formato de cunha desenvolvido para manter a postura confortável ao ler, assistir TV ou elevar as pernas. Disponível nas versões Simples e Premium (com massagem e energia quântica).',
+    highlights: [
+      'Formato ergonômico em cunha para apoio das costas ou pernas',
+      'Disponível nas versões Simples e Premium (com massagem e quântica)',
+      'Ideal para leitura, descanso e auxílio ao conforto circulatório',
+      'Espuma de produção própria Eko\'7',
+    ],
   },
   {
-    id: 'pulseiras-terapeuticas',
-    name: 'Pulseiras Magnéticas Eko\'7',
+    id: 'pulseiras',
+    name: 'Pulseiras',
     category: 'acessorio',
     categoryLabel: 'Acessório',
     image: './images/eko7/pulseiras.jpg',
     description:
-      'Pulseira em silicone cirúrgico hipoalergênico com fecho em aço inox, contendo ímãs de neodímio e pastilha de infravermelho longo.',
-    highlights: ['Ímãs de neodímio de alta potência', 'Pastilha de infravermelho longo photon', 'Silicone cirúrgico anatômico e ajustável', 'Resistente à água'],
+      'Pulseiras desenvolvidas com tecnologias de magnetismo e infravermelho longo Eko\'7, disponíveis em várias cores para acompanhar a rotina diária.',
+    highlights: [
+      'Tecnologias de magnetismo e infravermelho longo integradas',
+      'Disponível em diversas cores',
+      'Leve, prática e confortável para uso contínuo',
+      'Contraindicação: portadores de marcapasso',
+    ],
   },
   {
-    id: 'palmilha-terapeutica',
-    name: 'Palmilha Terapêutica Perfurada',
+    id: 'palmilha',
+    name: 'Palmilha',
     category: 'acessorio',
     categoryLabel: 'Acessório',
     image: './images/eko7/palmilha.jpg',
     description:
-      'Palmilha respirável perfurada com pastilhas de magnetos e infravermelho nos pontos de reflexologia plantar, adaptável a qualquer calçado fechado.',
-    highlights: ['Estimula pontos de reflexologia dos pés', 'Perfurada para ventilação contínua', 'Recortável nos números 34 ao 44', 'Reduz o impacto no calcanhar e joelhos'],
+      'Palmilha perfurada respirável equipada com pequenos ímãs e tecnologia de infravermelho longo, adaptável a calçados fechados para conforto ao caminhar.',
+    highlights: [
+      'Design perfurado para maior respirabilidade dos pés',
+      'Equipada com magnetos e infravermelho longo',
+      'Conforto prático para uso em calçados fechados',
+      'Consulte tamanhos disponíveis',
+    ],
   },
   {
     id: 'office-protect',
-    name: 'Office Protect — Assento Ergonômico',
+    name: 'Office Protect',
     category: 'acessorio',
     categoryLabel: 'Acessório',
     image: './images/eko7/office-protect.jpg',
     description:
-      'Almofada ergonômica de assento para cadeiras de escritório ou assentos automotivos, prevenindo dores no cóccix e problemas na lombar.',
-    highlights: ['Recorte ergonômico com alívio no cóccix', 'Espuma resiliente que não cede', 'Tecido respirável anti-transpiração', 'Reduz a fadiga ao sentar por muitas horas'],
+      'Assento e encosto ergonômico fabricado em espuma própria Eko\'7 e tecido respirável, ideal para cadeiras de escritório ou uso no carro durante longos períodos sentado.',
+    highlights: [
+      'Assento/encosto ergonômico para escritório ou carro',
+      'Fabricado com espuma própria Eko\'7',
+      'Revestimento em tecido respirável',
+      'Mais conforto postural para longas jornadas sentado',
+    ],
   },
   {
-    id: 'mascara-magnetos',
-    name: 'Máscara de Magnetos para Dormir',
+    id: 'mascara-de-magnetos',
+    name: 'Máscara de Magnetos',
     category: 'acessorio',
     categoryLabel: 'Acessório',
     image: './images/eko7/mascara-de-magnetos.jpg',
     description:
-      'Máscara de dormir em plush macio e respirável com bloqueio total de 100% da luz e pastilhas magnéticas posicionadas para relaxamento ocular.',
-    highlights: ['Bloqueio total da claridade ambiente', 'Plush macio com toque sedoso', 'Pastilhas de magnetos que aliviam tensão facial', 'Elástico com regulagem precisa'],
+      'Máscara de dormir confeccionada em plush macio e respirável para bloqueio confortável da claridade, aliada à tecnologia de magnetos Eko\'7.',
+    highlights: [
+      'Tecido plush macio e respirável',
+      'Bloqueio confortável de luz para o descanso',
+      'Tecnologia de magnetos Eko\'7 integrada',
+      'Ideal para casa e viagens',
+    ],
   },
   {
-    id: 'imantador-liquidos',
-    name: 'Imantador de Líquidos Eko\'7',
+    id: 'imantador-de-liquidos',
+    name: 'Imantador de Líquidos',
     category: 'acessorio',
     categoryLabel: 'Acessório',
     image: './images/eko7/imantador-de-liquidos.jpg',
     description:
-      'Dispositivo externo em aço inoxidável com 05 pastilhas de superímãs para imantação de jarras, garrafas e recipientes de água em geral.',
-    highlights: ['05 Superpastilhas magnéticas integradas', 'Aço inoxidável cirúrgico resistente à corrosão', 'Não precisa de refil ou bateria', 'Uso prático em qualquer jarra de água'],
+      'Dispositivo de uso externo equipado com 05 pastilhas de ímãs que atuam no campo magnético da água em jarras, garrafas e recipientes.',
+    highlights: [
+      'Dispositivo de uso externo prático',
+      'Equipado com 05 pastilhas de ímãs',
+      'Atua no campo magnético da água',
+      'Compatível com diferentes recipientes no dia a dia',
+    ],
   },
   {
     id: 'drive-eko7',
-    name: 'Drive Eko\'7 — Encosto Automotivo',
+    name: 'Drive Eko7',
     category: 'acessorio',
     categoryLabel: 'Acessório',
     image: './images/eko7/drive-eko7.jpg',
     description:
-      'Encosto postural automotivo com perfilado terapêutico, magnetos e photon, tornando qualquer viagem ou trânsito muito menos cansativo.',
-    highlights: ['Encaixe universal em bancos de motorista ou passageiro', 'Fixação firme por tiras elásticas reguláveis', 'Massagem passiva do perfilado tipo do-in', 'Previne dores nas costas e lombar ao dirigir'],
+      'Encosto e assento ergonômico em tecido respirável ideal para quem passa longas horas dirigindo ou sentado, oferecendo conforto e suporte postural.',
+    highlights: [
+      'Encosto/assento ergonômico automotivo',
+      'Revestimento em tecido respirável',
+      'Ideal para longas horas dirigindo ou viajando',
+      'Conforto postural com padrão de qualidade Eko\'7',
+    ],
   },
   {
-    id: 'colar-magnetos',
-    name: 'Colar de Magnetos Cervical',
+    id: 'colar-de-magnetos',
+    name: 'Colar de Magnetos',
     category: 'acessorio',
     categoryLabel: 'Acessório',
     image: './images/eko7/colar-de-magnetos.jpg',
     description:
-      'Acessório cervical terapêutico indicado para quem sofre com tensões no trapézio causadas por longas horas diante de telas ou estresse.',
-    highlights: ['Campo magnético focado na região cervical', 'Design discreto e confortável', 'Alívio para rigidez e dores no pescoço', 'Material macio e hipoalergênico'],
+      'Colar desenvolvido para proporcionar conforto cervical durante o uso prolongado de computador, direção ou prática de esportes.',
+    highlights: [
+      'Focado no conforto da região cervical',
+      'Indicado para rotina de computador, direção e esportes',
+      'Tecnologia de magnetos Eko\'7',
+      'Contraindicação: portadores de marcapasso',
+    ],
   },
   {
-    id: 'cinta-compressao',
-    name: 'Cinta de Compressão e Postura',
+    id: 'cinta-de-compressao',
+    name: 'Cinta de Compressão',
     category: 'acessorio',
     categoryLabel: 'Acessório',
     image: './images/eko7/cinta-de-compressao.jpg',
     description:
-      'Cinta elástica reforçada com hastes de sustentação que estabilizam a coluna lombar e auxiliam no alinhamento postural durante o dia.',
-    highlights: ['Hastes flexíveis de sustentação lombar', 'Compressão ajustável com duplo fecho de velcro', 'Tecido ventilado com canais de ar', 'Auxilia na prevenção de lesões na coluna'],
+      'Cinta destinada a comprimir confortavelmente e auxiliar no alinhamento postural durante as atividades diárias.',
+    highlights: [
+      'Auxilia na compressão e no alinhamento postural',
+      'Conforto ergonômico para o uso cotidiano',
+      'Qualidade e tecnologia de bem-estar Eko\'7',
+      'Consulte tamanhos disponíveis',
+    ],
   },
   {
-    id: 'almofada-viagem',
-    name: 'Almofada de Viagem Viscoelástica',
+    id: 'almofada-de-viagem',
+    name: 'Almofada de Viagem',
     category: 'acessorio',
     categoryLabel: 'Acessório',
     image: './images/eko7/almofada-de-viagem.jpg',
     description:
-      'Apoio de pescoço ergonômico em espuma viscoelástica para viagens de avião, ônibus ou carro, com fecho frontal e capa removível.',
-    highlights: ['Espuma viscoelástica com memória', 'Apoio de queixo 360 graus que evita quedas da cabeça', 'Capa em plush aveludado com zíper', 'Acompanha botão de fechamento frontal'],
+      'Apoio ergonômico de pescoço para viagens longas, produzido com espuma própria Eko\'7 e tecnologia terapêutica inserida para maior relaxamento.',
+    highlights: [
+      'Apoio confortável para pescoço em viagens longas',
+      'Produzida com espuma de fabricação própria Eko\'7',
+      'Tecnologia Eko\'7 inserida para bem-estar',
+      'Leve e fácil de transportar',
+    ],
+  },
+  {
+    id: 'adesivo-de-magneto',
+    name: 'Adesivo de Magneto',
+    category: 'acessorio',
+    categoryLabel: 'Acessório',
+    image: './images/eko7/adesivo-de-magneto.jpg',
+    description:
+      'Acessório prático e reutilizável com tecnologia de magnetos embutidos para aplicação local voltada ao bem-estar. Não é tratamento médico; contraindicado para portadores de marcapasso.',
+    highlights: [
+      'Magnetos embutidos com aplicação local prática',
+      'Reutilizável no dia a dia',
+      'Acessório de bem-estar Eko\'7 (não substitui tratamento médico)',
+      'Contraindicado para portadores de marcapasso',
+    ],
+  },
+  {
+    id: 'almofada-de-suporte',
+    name: 'Almofada de Suporte',
+    category: 'acessorio',
+    categoryLabel: 'Acessório',
+    image: './images/eko7/almofada-de-suporte.jpg',
+    description:
+      'Fabricada em tecido plush leve, macio e aveludado com enchimento em espuma de produção própria Eko\'7, destinada a oferecer apoio anatômico, reduzir pressão local e colaborar no relaxamento muscular.',
+    highlights: [
+      'Tecido plush macio, leve e aveludado que permite transpiração natural',
+      'Enchimento em espuma de alto padrão Eko\'7',
+      'Reduz a pressão local e auxilia no relaxamento muscular',
+      'Conforto térmico e apoio anatômico versátil',
+    ],
   },
 ];
