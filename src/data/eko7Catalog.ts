@@ -46,12 +46,12 @@ export interface Eko7Product {
 }
 
 export const EKO7_CATEGORIES: Eko7Category[] = [
+  { slug: 'colchao', label: 'Colchão', featuredImage: './images/eko7/colchao-vienna.png', icon: 'bed' },
   { slug: 'acessorio', label: 'Acessório', featuredImage: './images/eko7/slim-hug.png', icon: 'sparkles' },
   { slug: 'box-e-cama', label: 'Box e Cama', featuredImage: './images/eko7/cama-grecia.jpg', icon: 'box' },
   { slug: 'cabeceira', label: 'Cabeceira', featuredImage: './images/eko7/cabeceira-olimpia.jpg', icon: 'headboard' },
   { slug: 'cadeira-e-poltrona', label: 'Cadeira e Poltrona', featuredImage: './images/eko7/poltrona-eko7.jpg', icon: 'chair' },
   { slug: 'calcados', label: 'Calçados', featuredImage: './images/eko7/chinelo-nuvem.jpg', icon: 'footprints' },
-  { slug: 'colchao', label: 'Colchão', featuredImage: './images/eko7/colchao-vienna.png', icon: 'bed' },
   { slug: 'colchonete', label: 'Colchonete', featuredImage: './images/eko7/colchonete-nomade.jpg', icon: 'mat' },
   { slug: 'linha-fitness', label: 'Linha Fitness', featuredImage: './images/eko7/top-fitness-nadador.jpg', icon: 'activity' },
   { slug: 'linha-intima', label: 'Linha Íntima', featuredImage: './images/eko7/sutia.jpg', icon: 'heart' },
