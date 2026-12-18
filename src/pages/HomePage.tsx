@@ -108,14 +108,14 @@ export const HomePage: React.FC = () => {
           />
 
           {/* Soft editorial left scrim */}
-          <div className="absolute inset-0 bg-gradient-to-r from-[#F6F2EE] via-[#F6F2EE]/90 to-transparent lg:via-[#F6F2EE]/70" />
+          <div className="absolute inset-0 bg-gradient-to-r from-[#F6F2EE] via-[#F6F2EE]/92 to-transparent lg:via-[#F6F2EE]/80" />
 
           {/* Delicate decorative curved arc in Azul Naturale (#6B9DD3) */}
           <svg
             viewBox="0 0 600 600"
             fill="none"
             aria-hidden="true"
-            className="hidden lg:block absolute left-[43%] top-1/2 -translate-y-1/2 h-[120%] w-auto pointer-events-none select-none opacity-85"
+            className="hidden lg:block absolute left-[46%] top-1/2 -translate-y-1/2 h-[120%] w-auto pointer-events-none select-none opacity-85"
           >
             <motion.path
               initial={{ opacity: 0, pathLength: 0.01 } as any}
@@ -128,28 +128,28 @@ export const HomePage: React.FC = () => {
             />
           </svg>
 
-          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 lg:py-28 relative z-10 w-full">
-            <div className="max-w-xl space-y-6">
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-24 relative z-10 w-full">
+            <div className="max-w-[600px] space-y-5">
               <BlurReveal delay={0.05}>
                 <p className="text-[11px] sm:text-xs font-extrabold tracking-[0.18em] uppercase text-naturale-slate/75">
-                  REVENDEDOR AUTORIZADO EKO&apos;7®
+                  REVENDEDOR AUTORIZADO EKO’7®
                 </p>
               </BlurReveal>
 
               <BlurReveal delay={0.12}>
-                <h1 className="text-4xl sm:text-5xl lg:text-[56px] font-extrabold text-naturale-slate leading-[1.12] tracking-tight">
-                  Conforto e qualidade para seu bem-estar
+                <h1 className="text-[34px] sm:text-[44px] lg:text-[48px] font-extrabold text-naturale-slate leading-[1.13] tracking-tight">
+                  A qualidade do seu sono começa pela escolha do colchão.
                 </h1>
               </BlurReveal>
 
               <BlurReveal delay={0.18}>
-                <p className="text-base sm:text-lg text-naturale-muted leading-relaxed max-w-md">
-                  Sistemas de dormir terapêuticos e ortopédicos com densidade progressiva e consultoria personalizada para o seu biotipo.
+                <p className="text-[15.5px] sm:text-[17px] text-naturale-muted leading-[1.65] max-w-[540px]">
+                  Na Naturale, você encontra colchões desenvolvidos com tecnologias voltadas à ergonomia e ao suporte corporal, além de orientação personalizada para identificar o modelo mais adequado ao seu biotipo.
                 </p>
               </BlurReveal>
 
               <BlurReveal delay={0.25}>
-                <div className="flex flex-wrap items-center gap-7 pt-3">
+                <div className="flex flex-wrap items-center gap-6 sm:gap-7 pt-3">
                   <motion.div whileHover={{ scale: 1.03 }} whileTap={{ scale: 0.97 }}>
                     <Link
                       to="/produtos"
@@ -162,14 +162,14 @@ export const HomePage: React.FC = () => {
 
                   <a
                     href={getWhatsAppLink(
-                      'Olá! Gostaria de falar com o consultor da Naturale Colchões.'
+                      'Olá! Gostaria de falar com um consultor da Naturale Colchões.'
                     )}
                     target="_blank"
                     rel="noreferrer"
                     className="inline-flex items-center gap-2 text-sm font-bold text-naturale-slate hover:text-naturale-marsala border-b border-naturale-slate/40 hover:border-naturale-marsala pb-1 transition-colors group"
                   >
                     <MessageCircle className="w-4 h-4 text-naturale-marsala" />
-                    Fale com o consultor
+                    Fale com um consultor
                     <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
                   </a>
                 </div>
